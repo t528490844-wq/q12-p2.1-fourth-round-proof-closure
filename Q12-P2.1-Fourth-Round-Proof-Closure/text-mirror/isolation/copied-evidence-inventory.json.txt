@@ -1,0 +1,750 @@
+{
+  "schema": "t4-copied-evidence-inventory/v1",
+  "count": 124,
+  "items": [
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\scripts\\t4_poly.py",
+      "dst": "11-research-scripts-and-oracles/t4_poly.py",
+      "sha256": "d473f54c788d5bf8544149a5cd2ca7b3b45d180b594d5c9bd106f63c6b393a48",
+      "bytes": 16114
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\scripts\\test_t4_poly.py",
+      "dst": "11-research-scripts-and-oracles/test_t4_poly.py",
+      "sha256": "c7d930ba06a916c4599cc3f0527f691b064d493b2886ef93c16f7af25d330a72",
+      "bytes": 6400
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\scripts\\mpoly.py",
+      "dst": "11-research-scripts-and-oracles/mpoly.py",
+      "sha256": "14bf15a061024498aa171777738e4d5603fb882308aaf163cc953d050ec6d2d3",
+      "bytes": 2593
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\scripts\\head_symbolic_recompute.py",
+      "dst": "11-research-scripts-and-oracles/head_symbolic_recompute.py",
+      "sha256": "c78abc7ba3032313c03f424bb5fbe87e7a47a3e9245bab06d582587b82f1cf13",
+      "bytes": 17785
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\scripts\\head_deepen_t4.py",
+      "dst": "11-research-scripts-and-oracles/head_deepen_t4.py",
+      "sha256": "826f8a3a29de9f60c8bb2569247a3d2f724d16ede20abef335270fa4076fe791",
+      "bytes": 15585
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\scripts\\_patch_deepen.py",
+      "dst": "11-research-scripts-and-oracles/_patch_deepen.py",
+      "sha256": "00da6872ade0c2011a9da727314801ad5ba43ba91fc606b9c9e9e73d83307b84",
+      "bytes": 5579
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\scripts\\torso_oracle_t4.py",
+      "dst": "11-research-scripts-and-oracles/torso_oracle_t4.py",
+      "sha256": "b8fcb9722e3b75801e97e192e031862116779f6d001a7ee995a586da3dc59ab0",
+      "bytes": 30755
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\scripts\\torso_fixed_prototype_t4.py",
+      "dst": "11-research-scripts-and-oracles/torso_fixed_prototype_t4.py",
+      "sha256": "d50096f1178297b26659d54a421e37a8e62bf1e0687c5f25b977e3f6f51c7629",
+      "bytes": 18127
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\scripts\\torso_knot_tie_exact.py",
+      "dst": "11-research-scripts-and-oracles/torso_knot_tie_exact.py",
+      "sha256": "1445d5875b9e3d9927a433fddc7861f704883e136f41c1ac5eb778efe5eb6e6d",
+      "bytes": 6916
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\scripts\\test_torso_oracle_tie.py",
+      "dst": "11-research-scripts-and-oracles/test_torso_oracle_tie.py",
+      "sha256": "322571200466b761f7e6d09a9f739d11f16ba07fcc0e85477b7f557d85339296",
+      "bytes": 3040
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\scripts\\run_t4_oracle_torso_8cases.py",
+      "dst": "11-research-scripts-and-oracles/run_t4_oracle_torso_8cases.py",
+      "sha256": "db654deef549efb9da193de0c1316ca96a3ecf966acc6d8ed9302ad593e992ab",
+      "bytes": 1617
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\scripts\\run_torso_crosscheck_t4.py",
+      "dst": "11-research-scripts-and-oracles/run_torso_crosscheck_t4.py",
+      "sha256": "f096af3b1e7ced1d65354caf6bbb07d7f1c41c752712348387078abe2878e10a",
+      "bytes": 4946
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\scripts\\run_r2_torso_orig_case.py",
+      "dst": "11-research-scripts-and-oracles/run_r2_torso_orig_case.py",
+      "sha256": "8a974652d835e22ef54d2d92537da37f309a90aa9d6e56af66eaf8a2c8ac733f",
+      "bytes": 2472
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\scripts\\isolation_runner.py",
+      "dst": "11-research-scripts-and-oracles/isolation_runner.py",
+      "sha256": "59469c30cd08ab961a892816ad8debbd52ed0abfe03bbcdd93c0bcd5197e5ea6",
+      "bytes": 8544
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\scripts\\torso_8_defect_cases.json",
+      "dst": "13-counterexamples-and-boundary-suite/torso_8_defect_cases.json",
+      "sha256": "4de0e8a3f8989111d12f8ce7194ab99177e14500524c3ba8e6ce2444b94d7d94",
+      "bytes": 13364
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\scripts\\inputs_torso_cases.json",
+      "dst": "13-counterexamples-and-boundary-suite/inputs_torso_cases.json",
+      "sha256": "aecfc43106bfa39a925259aab81e48064fc5d619e6d40dd4b37218a88e18fe1f",
+      "bytes": 219
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\scripts\\inputs_empty.json",
+      "dst": "13-counterexamples-and-boundary-suite/inputs_empty.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\t3_full_tree\\144-software-certificate-obligations\\144-obligations-preparation.json",
+      "dst": "11-research-scripts-and-oracles/t3-baseline-data/144-obligations-preparation.json",
+      "sha256": "432417fa862050633e47b354ab6f9313fd113d7c156eea68b237a898717138c7",
+      "bytes": 1044257
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\t3_full_tree\\144-software-certificate-obligations\\complex-6-extra-72-obligations.json",
+      "dst": "11-research-scripts-and-oracles/t3-baseline-data/complex-6-extra-72-obligations.json",
+      "sha256": "be7c6361e038b9eb06db85b9e9695e5fc75047ffd25ef97e5e7bc53aea38940b",
+      "bytes": 301138
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\t3_full_tree\\144-software-certificate-obligations\\status-dictionary.json",
+      "dst": "11-research-scripts-and-oracles/t3-baseline-data/status-dictionary.json",
+      "sha256": "abacd747e8af15698c0ab540fb74ada5835dd937ac64c2162082907e5e30feaf",
+      "bytes": 12526
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\t3_full_tree\\144-software-certificate-obligations\\144-状态口径统一与字段词典.md",
+      "dst": "11-research-scripts-and-oracles/t3-baseline-data/144-状态口径统一与字段词典.md",
+      "sha256": "80c24382b57f6cd0549b9f2e9a54bdc236bec8c6ed8d0b24da10ce8256666538",
+      "bytes": 8923
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\t3_full_tree\\G-P2F-PROOF-final-audit\\G-P2F-PROOF-final-audit.json",
+      "dst": "11-research-scripts-and-oracles/t3-baseline-data/G-P2F-PROOF-final-audit.json",
+      "sha256": "c8f35445bb128594457faab37b71d1d14da6238d0f7c2cfa1935f5288de56999",
+      "bytes": 32231
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\t3_full_tree\\G-P2F-PROOF-final-audit\\G-P2F-PROOF-14项门禁最终审查报告.md",
+      "dst": "11-research-scripts-and-oracles/t3-baseline-data/G-P2F-PROOF-14项门禁最终审查报告.md",
+      "sha256": "696728049268760d49ffd377081bb1408fea47c83254803440834ee6212cde34",
+      "bytes": 23224
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\t3_full_tree\\18-part-proof-reaudit\\18-part-reaudit.json",
+      "dst": "11-research-scripts-and-oracles/t3-baseline-data/18-part-reaudit.json",
+      "sha256": "fdd97f6f5838980806f1ef1ff546f1cc86f21197053f7d6c9e3971856c394804",
+      "bytes": 233143
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\t3_full_tree\\manifest.json",
+      "dst": "11-research-scripts-and-oracles/t3-baseline-data/t3-manifest.json",
+      "sha256": "e74655ec9522751b1783fab883ca77bf78aa3147400dafd1fea3f5384b6c1c3a",
+      "bytes": 234912
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\t3_full_tree\\SHA256SUMS",
+      "dst": "11-research-scripts-and-oracles/t3-baseline-data/t3-SHA256SUMS.txt",
+      "sha256": "824c993d9e06ae5004e894da4b1c82f6fd599ca270ed5f5dda8257606ff0d694",
+      "bytes": 163466
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\integration\\PARALLEL-ISOLATION-EXECUTION-PLAN.md",
+      "dst": "isolation/PARALLEL-ISOLATION-EXECUTION-PLAN.md",
+      "sha256": "c0177a79e21dfc6a8c861776e85ae09636f62b2d4983bfa569c81f0d94031cee",
+      "bytes": 9072
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\snapshot-manifest.json",
+      "dst": "isolation/snapshot-manifest.json",
+      "sha256": "054853bcd8bb093ca80aee007787147c55594e52224b9b62251f392f7f7c397e",
+      "bytes": 252834
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\t3-full-snapshot-manifest.json",
+      "dst": "isolation/t3-full-snapshot-manifest.json",
+      "sha256": "e0d015374e337cbc440a193572c4da6d270d84fd761bd5b6dbe6df10430dd127",
+      "bytes": 233543
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_head_deepen_v1\\meta.json",
+      "dst": "history-failed-runs/T4_head_deepen_v1/meta.json",
+      "sha256": "9484b8489a53fb435cd7c18623e9d22e5b6b9e534b7e1b745780e852b9fb368c",
+      "bytes": 5124
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_head_deepen_v1\\logs\\stderr.log",
+      "dst": "history-failed-runs/T4_head_deepen_v1/logs-stderr.log",
+      "sha256": "e3169ae7883383185cc6b28046dabe97a84f55424e5553c00449f8a24d298504",
+      "bytes": 1114
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_head_deepen_v2\\meta.json",
+      "dst": "history-failed-runs/T4_head_deepen_v2/meta.json",
+      "sha256": "93643664da15e2a021f20d179907ae30cf1b36078fa5feb4ed38aeef2967576c",
+      "bytes": 5271
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_head_deepen_v2\\logs\\stdout.log",
+      "dst": "history-failed-runs/T4_head_deepen_v2/logs-stdout.log",
+      "sha256": "5d8c98f056143bac7651d3819e8c63fb0a725c43bc8b96a82958c75dff8df658",
+      "bytes": 40
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_head_deepen_v2\\out\\result.json",
+      "dst": "history-failed-runs/T4_head_deepen_v2/out-result.json",
+      "sha256": "5782d0f5bcb7efbd9e350ed08dac37600521056000bab86f07f65fa1ae2f12c9",
+      "bytes": 22303
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_head_deepen_v3\\meta.json",
+      "dst": "history-failed-runs/T4_head_deepen_v3/meta.json",
+      "sha256": "3ca30b54a50d2f9f6da05d406cabec69f49f97453056788e64677b91df3222da",
+      "bytes": 5271
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_head_deepen_v3\\logs\\stdout.log",
+      "dst": "history-failed-runs/T4_head_deepen_v3/logs-stdout.log",
+      "sha256": "85a970ead30d63ac81c71d90b1ea9b0fad5ea5c34a627500146399fcb1258019",
+      "bytes": 40
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_head_deepen_v3\\out\\result.json",
+      "dst": "history-failed-runs/T4_head_deepen_v3/out-result.json",
+      "sha256": "ac5455a8b7d505865e11433675036e76ef43513ed12024ed5f21342cae31626b",
+      "bytes": 22303
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_head_deepen_v4\\meta.json",
+      "dst": "history-failed-runs/T4_head_deepen_v4/meta.json",
+      "sha256": "808804d69436997df4a8507f5a4b849ad258ae2101886777386d60cff8504496",
+      "bytes": 5271
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_head_deepen_v4\\logs\\stdout.log",
+      "dst": "history-failed-runs/T4_head_deepen_v4/logs-stdout.log",
+      "sha256": "2797327e16806e40a0be151978c649f0cf03cd7347aafc513fdb7204aa6bdef5",
+      "bytes": 39
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_head_deepen_v4\\out\\result.json",
+      "dst": "history-failed-runs/T4_head_deepen_v4/out-result.json",
+      "sha256": "e83aa7a7fd79dffa948c438e169eb7a6ba0faa51e77a70df2c034e2ae3f92096",
+      "bytes": 22302
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_head_deepen_v6\\meta.json",
+      "dst": "12-execution-logs/T4_head_deepen_v6/meta.json",
+      "sha256": "e9c29de2f4387a5a5642906646aa22c3e1b0d50a903bb690118de92664e3fbf6",
+      "bytes": 4623
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_head_deepen_v6\\logs\\stdout.log",
+      "dst": "12-execution-logs/T4_head_deepen_v6/logs-stdout.log",
+      "sha256": "4cf94c47fc2747099318c55add18e9ed9c320e0da509d2d243bb09fbc7f53ac8",
+      "bytes": 40
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_head_deepen_v6\\out\\result.json",
+      "dst": "12-execution-logs/T4_head_deepen_v6/out-result.json",
+      "sha256": "7d6f9a64705ee081f58ca4840f5c6e04a4c33ff5afbf459647c33f2c6b5ae8c4",
+      "bytes": 30875
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_head_symbolic_recompute_v1\\meta.json",
+      "dst": "12-execution-logs/T4_head_symbolic_recompute_v1/meta.json",
+      "sha256": "2d69a04ca0bebb9428881e091f2f1ca8b86c355c7b329956b0b0e8ae6462f0d7",
+      "bytes": 4665
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_head_symbolic_recompute_v1\\logs\\stdout.log",
+      "dst": "12-execution-logs/T4_head_symbolic_recompute_v1/logs-stdout.log",
+      "sha256": "ea0b09781500dd98e660cfca0535f63e46191242162f9a4e9db8dced77720a1c",
+      "bytes": 44
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_head_symbolic_recompute_v1\\out\\result.json",
+      "dst": "12-execution-logs/T4_head_symbolic_recompute_v1/out-result.json",
+      "sha256": "6d7221c43782c27964951e13ad80604b70606f87016735961bcb2e02042aa043",
+      "bytes": 25648
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case0_v1\\meta.json",
+      "dst": "history-failed-runs/T4_r2_torso_orig_case0_v1/meta.json",
+      "sha256": "a2b2a379d004a0483bcff24493a530ce8873a91e755330d8fd5a5e82c68dfc78",
+      "bytes": 7348
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case0_v1\\logs\\stderr.log",
+      "dst": "history-failed-runs/T4_r2_torso_orig_case0_v1/logs-stderr.log",
+      "sha256": "c2dddc9b62204375b457c6944487aae22d8883a27aa26e58c01540c58276db53",
+      "bytes": 713
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case0_v2\\meta.json",
+      "dst": "12-execution-logs/T4_r2_torso_orig_case0_v2/meta.json",
+      "sha256": "b35aca7a3ef1c6e0995c045cdf8e582fe303d5713963b1a1cd5f8e443a99482d",
+      "bytes": 8221
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case0_v2\\logs\\stdout.log",
+      "dst": "12-execution-logs/T4_r2_torso_orig_case0_v2/logs-stdout.log",
+      "sha256": "be5a89740a864ce1ea09974b212754a9334669d137662dd3f06c512ed9c4c906",
+      "bytes": 508
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case0_v2\\out\\result.json",
+      "dst": "12-execution-logs/T4_r2_torso_orig_case0_v2/out-result.json",
+      "sha256": "ba173253e97dc58d4e85d53f4df0e020a6e3640d75e34cc78b56d7253b0d09c7",
+      "bytes": 2004
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case1_v1\\meta.json",
+      "dst": "history-failed-runs/T4_r2_torso_orig_case1_v1/meta.json",
+      "sha256": "d9f75dfc501a082d05b8c454e726b5910487b1e50d79ec8452b0858a0229b62a",
+      "bytes": 7348
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case1_v1\\logs\\stderr.log",
+      "dst": "history-failed-runs/T4_r2_torso_orig_case1_v1/logs-stderr.log",
+      "sha256": "83edf157de9ff02a23e91bb0db13cc0f64c586a419e9f7c6713d245022437435",
+      "bytes": 713
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case1_v2\\meta.json",
+      "dst": "12-execution-logs/T4_r2_torso_orig_case1_v2/meta.json",
+      "sha256": "94de88c10ad7070c19b1527bd0c63f825f3df98f5ef768a2c9ae025efd346dcb",
+      "bytes": 8221
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case1_v2\\logs\\stdout.log",
+      "dst": "12-execution-logs/T4_r2_torso_orig_case1_v2/logs-stdout.log",
+      "sha256": "f6ffbdb90942ecc2540aa34f36c3a136292fe262fec9b810ed5d5dbf3514a13c",
+      "bytes": 508
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case1_v2\\out\\result.json",
+      "dst": "12-execution-logs/T4_r2_torso_orig_case1_v2/out-result.json",
+      "sha256": "45221dabae2d08f2d139678ebe1305fe6895db33d3619a57e280631c0a08c6f7",
+      "bytes": 2008
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case2_v1\\meta.json",
+      "dst": "history-failed-runs/T4_r2_torso_orig_case2_v1/meta.json",
+      "sha256": "d8264872eac38248af9f4c7ddbe969fbb1d6e37d871e4706a44596fd1b799374",
+      "bytes": 7348
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case2_v1\\logs\\stderr.log",
+      "dst": "history-failed-runs/T4_r2_torso_orig_case2_v1/logs-stderr.log",
+      "sha256": "e6ad5a79a833a5f512168061a3f025a6aeb3306412e0f7016aab8267927bc089",
+      "bytes": 713
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case2_v2\\meta.json",
+      "dst": "12-execution-logs/T4_r2_torso_orig_case2_v2/meta.json",
+      "sha256": "b6b446691348532b6d23c7d9c2630f8e9c76c1003f31e1cd6f33d59ae806b05d",
+      "bytes": 8221
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case2_v2\\logs\\stdout.log",
+      "dst": "12-execution-logs/T4_r2_torso_orig_case2_v2/logs-stdout.log",
+      "sha256": "45314b2f7dcb67b52bf71ceb505b386b1ef487624b7762d5b529751c201ab5f7",
+      "bytes": 507
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case2_v2\\out\\result.json",
+      "dst": "12-execution-logs/T4_r2_torso_orig_case2_v2/out-result.json",
+      "sha256": "1f236e3496a2c1dfa02068300b2bf2c09d31179b51a351e0bbc00e2957a7d6b5",
+      "bytes": 2009
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case3_v1\\meta.json",
+      "dst": "history-failed-runs/T4_r2_torso_orig_case3_v1/meta.json",
+      "sha256": "6fc70f723f552bac79f3ab7475f561a549dcc9fac8b9f6cb756d35ace0f04a07",
+      "bytes": 7348
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case3_v1\\logs\\stderr.log",
+      "dst": "history-failed-runs/T4_r2_torso_orig_case3_v1/logs-stderr.log",
+      "sha256": "d93d5b4d256fcf371fbd28423f08b72a99ec6b34b5505e32ef5e8b43dacf3a76",
+      "bytes": 713
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case3_v2\\meta.json",
+      "dst": "12-execution-logs/T4_r2_torso_orig_case3_v2/meta.json",
+      "sha256": "840f9c482e98b0ee24126efd8e374c561a9bcd4c5534b8927ee9c36622dd7904",
+      "bytes": 8221
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case3_v2\\logs\\stdout.log",
+      "dst": "12-execution-logs/T4_r2_torso_orig_case3_v2/logs-stdout.log",
+      "sha256": "9c074977008608d9ee2b53b8bdd74732e57d3bc18d97c744602359ac0a5e9a04",
+      "bytes": 132
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case3_v2\\out\\result.json",
+      "dst": "12-execution-logs/T4_r2_torso_orig_case3_v2/out-result.json",
+      "sha256": "3152540af30f1946bbba063c531df2ad12181f5d501aca94063b4f37eb652590",
+      "bytes": 920
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case4_v1\\meta.json",
+      "dst": "history-failed-runs/T4_r2_torso_orig_case4_v1/meta.json",
+      "sha256": "6876128bc1e0df5e2fca7ee71aca1af2913fbc9061bd615f60ff4c0433799c67",
+      "bytes": 7348
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case4_v1\\logs\\stderr.log",
+      "dst": "history-failed-runs/T4_r2_torso_orig_case4_v1/logs-stderr.log",
+      "sha256": "2cf7304dee93b0bf09798acd59e0435a388d76a856f4b72e9c073e0a271f979c",
+      "bytes": 713
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case5_v1\\meta.json",
+      "dst": "history-failed-runs/T4_r2_torso_orig_case5_v1/meta.json",
+      "sha256": "a2cd3c39747ee825a8e4ebdfbcc3d01b4f1f6e8785f5eb5c52e334edf7135412",
+      "bytes": 7347
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case5_v1\\logs\\stderr.log",
+      "dst": "history-failed-runs/T4_r2_torso_orig_case5_v1/logs-stderr.log",
+      "sha256": "326047a01f1937484a1d3b56901f4569783e179aebad67c9c03f8c2e3a01f8b2",
+      "bytes": 713
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case6_v1\\meta.json",
+      "dst": "history-failed-runs/T4_r2_torso_orig_case6_v1/meta.json",
+      "sha256": "d7c6fa91bb624fa5e43a3ba97fc503f9865540f87dca94f602a67a459e6ffba1",
+      "bytes": 7348
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case6_v1\\logs\\stderr.log",
+      "dst": "history-failed-runs/T4_r2_torso_orig_case6_v1/logs-stderr.log",
+      "sha256": "a7cddb5683140ac2630e56f0e0ee3b4e74f2ac854eda73021ab24aed170147e9",
+      "bytes": 713
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case6_v2\\meta.json",
+      "dst": "12-execution-logs/T4_r2_torso_orig_case6_v2/meta.json",
+      "sha256": "bb5378134641d56a9b9c816bdb424ee6a08bad350cebf6aa8cb2182335012102",
+      "bytes": 8221
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case6_v2\\logs\\stdout.log",
+      "dst": "12-execution-logs/T4_r2_torso_orig_case6_v2/logs-stdout.log",
+      "sha256": "0a25923a7eebe9ef7ffa44e55a2b3444defaea6e4ef095ea6269503674903557",
+      "bytes": 132
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case6_v2\\out\\result.json",
+      "dst": "12-execution-logs/T4_r2_torso_orig_case6_v2/out-result.json",
+      "sha256": "c34a9b1f1ae063e40f9cbfbe0df8b4c74ac8da0939556ec28303a48789de595c",
+      "bytes": 922
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case7_v1\\meta.json",
+      "dst": "history-failed-runs/T4_r2_torso_orig_case7_v1/meta.json",
+      "sha256": "27e6f98ac7e03dea87f466f860380d64448c4bb5271e5e5b2bf09777b1359d21",
+      "bytes": 7348
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case7_v1\\logs\\stderr.log",
+      "dst": "history-failed-runs/T4_r2_torso_orig_case7_v1/logs-stderr.log",
+      "sha256": "54ed883e93ea180e4bc8598ede4bd6d79f24ef77a118c5f5817f6cfd665b2539",
+      "bytes": 713
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v2\\meta.json",
+      "dst": "history-failed-runs/T4_torso_crosscheck_v2/meta.json",
+      "sha256": "0b7891fd4486c88457dec524f6a6f30fb845811203411fe516922a5bc042b302",
+      "bytes": 4647
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v2\\logs\\stderr.log",
+      "dst": "history-failed-runs/T4_torso_crosscheck_v2/logs-stderr.log",
+      "sha256": "4098720a32f5d7bb23d859256ea201bc98572d24f8196554438066b92a4e5958",
+      "bytes": 403
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v3\\meta.json",
+      "dst": "history-failed-runs/T4_torso_crosscheck_v3/meta.json",
+      "sha256": "18d2ef51e8b64ddcc427e541dcb271571bb8cb2e265b1082f89fdc6727a5c17f",
+      "bytes": 4879
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v3\\logs\\stdout.log",
+      "dst": "history-failed-runs/T4_torso_crosscheck_v3/logs-stdout.log",
+      "sha256": "ea58ad2cb5727d85012cf8f84e3e7f38952f6fbb4c6be935193c6abef384b6d8",
+      "bytes": 707
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v3\\out\\result.json",
+      "dst": "history-failed-runs/T4_torso_crosscheck_v3/out-result.json",
+      "sha256": "4bfe586388d445a7d944bf4517af2c923ebf58d3e7307aef38360e40f444276a",
+      "bytes": 49909
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v4\\meta.json",
+      "dst": "12-execution-logs/T4_torso_crosscheck_v4/meta.json",
+      "sha256": "8233bba9e929e49ee6bd5209b9a2ae316e5f80a2113a2c510e679f0b43ed5fbd",
+      "bytes": 5323
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v4\\logs\\stdout.log",
+      "dst": "12-execution-logs/T4_torso_crosscheck_v4/logs-stdout.log",
+      "sha256": "9ff76897d5b680531c4ff3c203622a913f8233f622c8ea816bef596ba45a183f",
+      "bytes": 620
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v4\\out\\result.json",
+      "dst": "12-execution-logs/T4_torso_crosscheck_v4/out-result.json",
+      "sha256": "b5f71bf09abf6be31d48dab11f421a202d307a1b14d181190f0e8ed27eb3bb34",
+      "bytes": 13770
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_knot_tie_lemma_v1\\meta.json",
+      "dst": "12-execution-logs/T4_torso_knot_tie_lemma_v1/meta.json",
+      "sha256": "c98b771e0fee4aba241e732c8b238f9d1b8dd9cc6098c4e92d1fb57b6b52932e",
+      "bytes": 3293
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_knot_tie_lemma_v1\\logs\\stdout.log",
+      "dst": "12-execution-logs/T4_torso_knot_tie_lemma_v1/logs-stdout.log",
+      "sha256": "65e2195323cc8f17286d720a13c2c593824f107e7f54c88bc2e1e4cd89716a68",
+      "bytes": 71
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_knot_tie_lemma_v1\\out\\result.json",
+      "dst": "12-execution-logs/T4_torso_knot_tie_lemma_v1/out-result.json",
+      "sha256": "7a251b2a56f321194d87042c4ec26600afaab30eb7a7bc94741b8245743a4867",
+      "bytes": 1403
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_8cases_v1\\meta.json",
+      "dst": "12-execution-logs/T4_torso_oracle_8cases_v1/meta.json",
+      "sha256": "33925c7bb810cabcb678abbe7f1da0623b8f80df431922077c84fc62a1c4e632",
+      "bytes": 4787
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_8cases_v1\\logs\\stdout.log",
+      "dst": "12-execution-logs/T4_torso_oracle_8cases_v1/logs-stdout.log",
+      "sha256": "ef6bc50921c11d8100b3e2229fab54ab15baf509934b60fd779dc4831e5f219c",
+      "bytes": 246
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_8cases_v1\\out\\result.json",
+      "dst": "12-execution-logs/T4_torso_oracle_8cases_v1/out-result.json",
+      "sha256": "e78c1cc790dfed2666c467b5744a33ffd1190faa84acda86eb80b5e5781e86b4",
+      "bytes": 6407
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v1\\meta.json",
+      "dst": "history-failed-runs/T4_torso_oracle_tie_selftest_v1/meta.json",
+      "sha256": "b2889b072d03d9be0aad2231116afbf4d3e48c06cdd1c144dc68647625672ed0",
+      "bytes": 3969
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v1\\logs\\stderr.log",
+      "dst": "history-failed-runs/T4_torso_oracle_tie_selftest_v1/logs-stderr.log",
+      "sha256": "a38671320b8441102280d0733ae64bfcf6164da163fe4cd4b59f57856a4fbebe",
+      "bytes": 1252
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v2\\meta.json",
+      "dst": "history-failed-runs/T4_torso_oracle_tie_selftest_v2/meta.json",
+      "sha256": "e8e08f3e355bf815c9e6572f43647bb58bb576c7f07dd99e4dd1395c19e5e01a",
+      "bytes": 3971
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v2\\logs\\stderr.log",
+      "dst": "history-failed-runs/T4_torso_oracle_tie_selftest_v2/logs-stderr.log",
+      "sha256": "ab22cf7d58ef686002c13c267ef13fd460e56b81b8e441a09388b62a12a8063a",
+      "bytes": 441
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v3\\meta.json",
+      "dst": "history-failed-runs/T4_torso_oracle_tie_selftest_v3/meta.json",
+      "sha256": "3e85a5d1c1639f8938a757265ec10a39575591f163187ee3d412d608c90a99fb",
+      "bytes": 4120
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v3\\logs\\stdout.log",
+      "dst": "history-failed-runs/T4_torso_oracle_tie_selftest_v3/logs-stdout.log",
+      "sha256": "41265db670b87325bcd9c92c9809770f61c27ae72d3715e29a9a47b2ce4d7ae9",
+      "bytes": 1565
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v3\\out\\result.json",
+      "dst": "history-failed-runs/T4_torso_oracle_tie_selftest_v3/out-result.json",
+      "sha256": "5ba2bc5d196616920070be5f1bed16c5adbfb00aae5145d38849e442335f1380",
+      "bytes": 6605
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v4\\meta.json",
+      "dst": "12-execution-logs/T4_torso_oracle_tie_selftest_v4/meta.json",
+      "sha256": "393b95cf5b08d9114760a3118e7bdd49be3236b1ab3884b67b9dc4fa0dff4617",
+      "bytes": 4117
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v4\\logs\\stdout.log",
+      "dst": "12-execution-logs/T4_torso_oracle_tie_selftest_v4/logs-stdout.log",
+      "sha256": "987e33e84f7b3d596087a91e6a89c85a9bc55600870f7224abad02a740078afc",
+      "bytes": 1585
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v4\\out\\result.json",
+      "dst": "12-execution-logs/T4_torso_oracle_tie_selftest_v4/out-result.json",
+      "sha256": "68bbececd6aed9d79ca1e2b4a1d12374370dc4d0a3fe51b16d64c90591659364",
+      "bytes": 6460
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v1\\meta.json",
+      "dst": "history-failed-runs/T4_unit_poly_selftest_v1/meta.json",
+      "sha256": "1bcb7cd86bdf50b72f7e0b0347e083b530ae261ab1dcbac6bf5e7eceedb0b1ae",
+      "bytes": 3844
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v1\\logs\\stderr.log",
+      "dst": "history-failed-runs/T4_unit_poly_selftest_v1/logs-stderr.log",
+      "sha256": "73aba8b32e465b9c5746ed9f9f4067571eeea6aab680a747957972f7f783e8cf",
+      "bytes": 700
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v2\\meta.json",
+      "dst": "history-failed-runs/T4_unit_poly_selftest_v2/meta.json",
+      "sha256": "7488cdd6d6e34622914c7b63ddc44a66a7661dcd603364865c0fdd1fc4c59574",
+      "bytes": 3844
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v2\\logs\\stderr.log",
+      "dst": "history-failed-runs/T4_unit_poly_selftest_v2/logs-stderr.log",
+      "sha256": "a0e9e41f5af2ed32d094414cfac6c6d14fa5098cfd45a407a5a0405354b63b60",
+      "bytes": 832
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v3\\meta.json",
+      "dst": "history-failed-runs/T4_unit_poly_selftest_v3/meta.json",
+      "sha256": "df58701d6b03cbb8c45bf5dc6075e942ba9da2e01cbe208921ad406514ee1052",
+      "bytes": 3844
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v3\\logs\\stderr.log",
+      "dst": "history-failed-runs/T4_unit_poly_selftest_v3/logs-stderr.log",
+      "sha256": "ac839c675f4666b060dd202ce4dac37f53f3e37aea89e974e55503defab5f309",
+      "bytes": 820
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v4\\meta.json",
+      "dst": "history-failed-runs/T4_unit_poly_selftest_v4/meta.json",
+      "sha256": "e454bf3d6d8b7e2ae6806a32af0743399e7b363f3d6a8a61cdd497fbaea82af0",
+      "bytes": 3844
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v4\\logs\\stderr.log",
+      "dst": "history-failed-runs/T4_unit_poly_selftest_v4/logs-stderr.log",
+      "sha256": "a5e5ac67da941133ec6d4af8958c95d35fb357cb80c86f851c099453cb17c35b",
+      "bytes": 742
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v5\\meta.json",
+      "dst": "history-failed-runs/T4_unit_poly_selftest_v5/meta.json",
+      "sha256": "1a71b0013f0cec39298ef5866617b6225479027d23d52dcd4224be0dc108192e",
+      "bytes": 3844
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v5\\logs\\stderr.log",
+      "dst": "history-failed-runs/T4_unit_poly_selftest_v5/logs-stderr.log",
+      "sha256": "526141f70b6a7cff0b61ccd27aae867b9acaeb3f1d9fba05dffe3b575f76c543",
+      "bytes": 814
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v6\\meta.json",
+      "dst": "12-execution-logs/T4_unit_poly_selftest_v6/meta.json",
+      "sha256": "e4d766862dc9b4b86e56302be20e130306fc4b64b17492f6c82e80e07bfe0de2",
+      "bytes": 3990
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v6\\logs\\stdout.log",
+      "dst": "12-execution-logs/T4_unit_poly_selftest_v6/logs-stdout.log",
+      "sha256": "d1a9c750f931ed8f37dd217fa469e01a9e12918fa5c84def0b395c76739bed38",
+      "bytes": 31
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v6\\out\\result.json",
+      "dst": "12-execution-logs/T4_unit_poly_selftest_v6/out-result.json",
+      "sha256": "cb2ac7db4aa5d172bbe75d2a8b574dce54e312350df033d97c3bf10e3745dcee",
+      "bytes": 3693
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\matrix\\out\\scripts_and_logs\\audit_experiments_results.json",
+      "dst": "12-execution-logs/matrix-authenticity/audit_experiments_results.json",
+      "sha256": "bf803a73e5ab1d4ad03b14204f64c077828401b8b0300fc9f9c4732218dab8bd",
+      "bytes": 37801
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\matrix\\out\\scripts_and_logs\\audit_static_and_sandbox.py",
+      "dst": "12-execution-logs/matrix-authenticity/audit_static_and_sandbox.py",
+      "sha256": "4b38192092d6c24d20edb654f743ec1b92bf9eaee13e90e6dfe84f1d7cd1410f",
+      "bytes": 22107
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\matrix\\out\\scripts_and_logs\\audit_static_and_sandbox.run.log",
+      "dst": "12-execution-logs/matrix-authenticity/audit_static_and_sandbox.run.log",
+      "sha256": "3f5d55f1230c431f293b73f4b96f0df48dbd3ad6c93cbc8a24e302942b7eeeca",
+      "bytes": 1721
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\matrix\\out\\scripts_and_logs\\torso_runner.py",
+      "dst": "12-execution-logs/matrix-authenticity/torso_runner.py",
+      "sha256": "e80f13dfea0865e1e15fcbe7ad9a505e8a508e844e6ce80a687b4d367f24d8ad",
+      "bytes": 6671
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\matrix\\work\\torso_denom\\result.json",
+      "dst": "13-counterexamples-and-boundary-suite/matrix-torso_denom-result.json",
+      "sha256": "2487afd983d04ece9cdea42d8731f0ed3f8d7b74cb1ade6cd66608cd00ca9354",
+      "bytes": 2019
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\matrix\\work\\torso_sym\\result.json",
+      "dst": "13-counterexamples-and-boundary-suite/matrix-torso_sym-result.json",
+      "sha256": "a13a3da6fb0438aad8ff4c110ed75b4345534d1c74f932f35601055fb75b8a84",
+      "bytes": 951
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\matrix\\work\\torso_sym2\\result.json",
+      "dst": "13-counterexamples-and-boundary-suite/matrix-torso_sym2-result.json",
+      "sha256": "f26bf378e7c97c43abe1f8178b78536dc7f9b238ee15eecd6e9968a26e86d711",
+      "bytes": 1448
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\matrix\\work\\sandbox_experiments\\static_ast_scan.json",
+      "dst": "12-execution-logs/matrix-authenticity/static_ast_scan.json",
+      "sha256": "ed1331762ecde201214a26cd5953ab8609f973e34105f6eff837a2a243e5ed1c",
+      "bytes": 3257
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\clav\\work\\run_full_proto.py",
+      "dst": "history-failed-runs/subagents-clav-run_full_proto.py",
+      "sha256": "89edf2c1d473db1294f8ea93fdcf5f6164f4f69edb5880b66c4f632e42c9fb4a",
+      "bytes": 1753
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work\\private_copy_manifest.json",
+      "dst": "history-failed-runs/subagents-hand-private_copy_manifest.json",
+      "sha256": "c2984d5c2886a5921dceb130d3bba15a434b3d7e83673e81b3339fb228c99eb1",
+      "bytes": 12574
+    }
+  ]
+}

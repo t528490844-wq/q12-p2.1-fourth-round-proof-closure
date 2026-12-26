@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_torso_oracle_tie_selftest_v2\work\test_torso_oracle_tie.py", line 6, in <module>
+    import torso_oracle_t4 as O
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_torso_oracle_tie_selftest_v2\work\torso_oracle_t4.py", line 476
+    pass
+IndentationError: unexpected indent

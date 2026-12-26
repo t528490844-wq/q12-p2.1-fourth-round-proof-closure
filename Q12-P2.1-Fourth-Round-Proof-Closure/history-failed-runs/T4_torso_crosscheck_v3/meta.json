@@ -1,0 +1,99 @@
+{
+  "schema": "q12-t4-isolated-execution-meta/v1",
+  "task_id": "T4_torso_crosscheck_v3",
+  "run_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v3",
+  "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-I",
+    "-B",
+    "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v3\\work\\run_torso_crosscheck_t4.py",
+    "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/torso_8_defect_cases.json"
+  ],
+  "private_script_sha256": "0a0ad76fe4211b3561cf43d2c66718eb5564d124c82aafa3f518c8d0297b976c",
+  "cwd": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v3\\work",
+  "tmp_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v3\\tmp",
+  "out_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v3\\out",
+  "log_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v3\\logs",
+  "python_executable": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+  "python_version": "3.13.14 (main, Jun 11 2026, 04:04:46) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "win32",
+  "start_utc": "2026-12-26T06:05:57.134900+00:00",
+  "end_utc": "2026-12-26T06:11:14.064751+00:00",
+  "wall_duration_s": 316.929847,
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 1800.0,
+  "exception_text": null,
+  "seed": "20261226",
+  "env_overrides": {
+    "TMP": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v3\\tmp",
+    "TEMP": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v3\\tmp",
+    "TMPDIR": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v3\\tmp",
+    "HOME": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v3\\home",
+    "USERPROFILE": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_crosscheck_v3\\home",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONHASHSEED": "20261226"
+  },
+  "wrapper_exit_semantics": "nonzero iff child failed/timed_out/input changed/all_ok check failed (NEVER unconditional 0)",
+  "inputs_pre": [
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/torso_8_defect_cases.json",
+      "expected_sha256": "4de0e8a3f8989111d12f8ce7194ab99177e14500524c3ba8e6ce2444b94d7d94",
+      "actual_sha256_pre": "4de0e8a3f8989111d12f8ce7194ab99177e14500524c3ba8e6ce2444b94d7d94",
+      "ok_pre": true
+    },
+    {
+      "path": "run_torso_crosscheck_t4.py",
+      "expected_sha256": "0a0ad76fe4211b3561cf43d2c66718eb5564d124c82aafa3f518c8d0297b976c",
+      "actual_sha256_pre": "0a0ad76fe4211b3561cf43d2c66718eb5564d124c82aafa3f518c8d0297b976c",
+      "ok_pre": true
+    },
+    {
+      "path": "torso_oracle_t4.py",
+      "expected_sha256": "b8fcb9722e3b75801e97e192e031862116779f6d001a7ee995a586da3dc59ab0",
+      "actual_sha256_pre": "b8fcb9722e3b75801e97e192e031862116779f6d001a7ee995a586da3dc59ab0",
+      "ok_pre": true
+    },
+    {
+      "path": "torso_fixed_prototype_t4.py",
+      "expected_sha256": "d50096f1178297b26659d54a421e37a8e62bf1e0687c5f25b977e3f6f51c7629",
+      "actual_sha256_pre": "d50096f1178297b26659d54a421e37a8e62bf1e0687c5f25b977e3f6f51c7629",
+      "ok_pre": true
+    }
+  ],
+  "inputs_post": [
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/torso_8_defect_cases.json",
+      "actual_sha256_post": "4de0e8a3f8989111d12f8ce7194ab99177e14500524c3ba8e6ce2444b94d7d94",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "run_torso_crosscheck_t4.py",
+      "actual_sha256_post": "0a0ad76fe4211b3561cf43d2c66718eb5564d124c82aafa3f518c8d0297b976c",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "torso_oracle_t4.py",
+      "actual_sha256_post": "b8fcb9722e3b75801e97e192e031862116779f6d001a7ee995a586da3dc59ab0",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "torso_fixed_prototype_t4.py",
+      "actual_sha256_post": "d50096f1178297b26659d54a421e37a8e62bf1e0687c5f25b977e3f6f51c7629",
+      "unchanged_after_run": true
+    }
+  ],
+  "input_sha_all_verified": true,
+  "out_files_created": [
+    {
+      "rel": "result.json",
+      "bytes": 49909,
+      "sha256": "4bfe586388d445a7d944bf4517af2c923ebf58d3e7307aef38360e40f444276a"
+    }
+  ],
+  "tmp_files_left_count": 0,
+  "result_json_all_ok": false,
+  "runner_all_ok": false
+}

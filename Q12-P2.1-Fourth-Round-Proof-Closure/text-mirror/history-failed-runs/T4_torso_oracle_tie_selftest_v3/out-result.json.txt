@@ -1,0 +1,249 @@
+{
+  "schema": "t4-torso-oracle-tie-selftest/v1",
+  "checks": [
+    {
+      "name": "bottom_tie_exact",
+      "expected_cmp": 0,
+      "actual_status": "OK",
+      "actual_cmp": 0,
+      "ok": true,
+      "duration_s": 0.207839,
+      "splits": 18,
+      "certificate": "global_lb_eq_witness_d2_eq_delta2"
+    },
+    {
+      "name": "bottom_tie_plus_2pm60",
+      "expected_cmp": 1,
+      "actual_status": "OK",
+      "actual_cmp": 1,
+      "ok": true,
+      "duration_s": 0.175766,
+      "splits": 18,
+      "certificate": "global_lb_gt_delta2"
+    },
+    {
+      "name": "bottom_tie_minus_2pm60",
+      "expected_cmp": -1,
+      "actual_status": "OK",
+      "actual_cmp": -1,
+      "ok": true,
+      "duration_s": 0.168989,
+      "splits": 0,
+      "certificate": "verified_boundary_witness_d2_lt_delta2"
+    },
+    {
+      "name": "top_tie_exact",
+      "expected_cmp": 0,
+      "actual_status": "UNRESOLVED_BUDGET",
+      "actual_cmp": null,
+      "ok": false,
+      "duration_s": 29.760792,
+      "splits": 25000,
+      "certificate": null
+    },
+    {
+      "name": "top_tie_plus_2pm60",
+      "expected_cmp": 1,
+      "actual_status": "OK",
+      "actual_cmp": 1,
+      "ok": true,
+      "duration_s": 0.17863,
+      "splits": 0,
+      "certificate": "global_lb_gt_delta2"
+    },
+    {
+      "name": "top_tie_minus_2pm60",
+      "expected_cmp": -1,
+      "actual_status": "UNRESOLVED_BUDGET",
+      "actual_cmp": null,
+      "ok": false,
+      "duration_s": 29.038783,
+      "splits": 25000,
+      "certificate": null
+    },
+    {
+      "name": "knot_outside_delta_plus",
+      "expected_cmp": 1,
+      "actual_status": "OK",
+      "actual_cmp": 1,
+      "ok": true,
+      "duration_s": 0.213957,
+      "splits": 64,
+      "certificate": "global_lb_gt_delta2"
+    },
+    {
+      "name": "knot_outside_delta_minus",
+      "expected_cmp": -1,
+      "actual_status": "OK",
+      "actual_cmp": -1,
+      "ok": true,
+      "duration_s": 0.201211,
+      "splits": 0,
+      "certificate": "verified_boundary_witness_d2_lt_delta2"
+    }
+  ],
+  "raw_results": [
+    {
+      "name": "bottom_tie_exact",
+      "expected_cmp": 0,
+      "result": {
+        "status": "OK",
+        "cmp": 0,
+        "near": true,
+        "part_id": 6,
+        "certificate": "global_lb_eq_witness_d2_eq_delta2",
+        "lb_d2": "1/250000",
+        "ub_d2": "1/250000",
+        "witness_q": [
+          "3281/40000",
+          "-3/10",
+          "0"
+        ],
+        "splits": 18,
+        "heap_size": 730,
+        "duration_s": 0.207839
+      }
+    },
+    {
+      "name": "bottom_tie_plus_2pm60",
+      "expected_cmp": 1,
+      "result": {
+        "status": "OK",
+        "cmp": 1,
+        "near": false,
+        "part_id": 6,
+        "certificate": "global_lb_gt_delta2",
+        "lb_d2": "83076749736557314114081979195473161/20769187434139310514121985316880384000000",
+        "ub_d2": "83076749736557314114081979195473161/20769187434139310514121985316880384000000",
+        "splits": 18,
+        "heap_size": 730,
+        "duration_s": 0.175766
+      }
+    },
+    {
+      "name": "bottom_tie_minus_2pm60",
+      "expected_cmp": -1,
+      "result": {
+        "status": "OK",
+        "cmp": -1,
+        "near": true,
+        "part_id": 6,
+        "certificate": "verified_boundary_witness_d2_lt_delta2",
+        "d2_witness": "83076749736557169998893903339601161/20769187434139310514121985316880384000000",
+        "lb_d2": "0",
+        "ub_d2": "83076749736557169998893903339601161/20769187434139310514121985316880384000000",
+        "witness_q": [
+          "3281/40000",
+          "-3/10",
+          "0"
+        ],
+        "splits": 0,
+        "heap_size": 712,
+        "duration_s": 0.168989
+      }
+    },
+    {
+      "name": "top_tie_exact",
+      "expected_cmp": 0,
+      "result": {
+        "status": "UNRESOLVED_BUDGET",
+        "cmp": null,
+        "near": null,
+        "part_id": 6,
+        "certificate": null,
+        "lb_d2": "1/250000",
+        "ub_d2": "849295669/202500000000",
+        "witness_q": [
+          "1/5",
+          "19717/45000",
+          "0"
+        ],
+        "lb_minus_delta2_sign": 0,
+        "ub_minus_delta2": "848485669/202500000000",
+        "splits": 25000,
+        "heap_size": 25712,
+        "duration_s": 29.760792
+      }
+    },
+    {
+      "name": "top_tie_plus_2pm60",
+      "expected_cmp": 1,
+      "result": {
+        "status": "OK",
+        "cmp": 1,
+        "near": false,
+        "part_id": 6,
+        "certificate": "global_lb_gt_delta2",
+        "lb_d2": "83076749736557314114081979195473161/20769187434139310514121985316880384000000",
+        "ub_d2": "4409795234115934907022066931745941543579849/1051440113853302594777425506667069440000000000",
+        "splits": 0,
+        "heap_size": 712,
+        "duration_s": 0.17863
+      }
+    },
+    {
+      "name": "top_tie_minus_2pm60",
+      "expected_cmp": -1,
+      "result": {
+        "status": "UNRESOLVED_BUDGET",
+        "cmp": null,
+        "near": null,
+        "part_id": 6,
+        "certificate": null,
+        "lb_d2": "83076749736557169998893903339601161/20769187434139310514121985316880384000000",
+        "ub_d2": "4409795234115934674122915801908111399579849/1051440113853302594777425506667069440000000000",
+        "witness_q": [
+          "1/5",
+          "19717/45000",
+          "0"
+        ],
+        "lb_minus_delta2_sign": -1,
+        "ub_minus_delta2": "4405589473660521463743806099881443121819849/1051440113853302594777425506667069440000000000",
+        "splits": 25000,
+        "heap_size": 25712,
+        "duration_s": 29.038783
+      }
+    },
+    {
+      "name": "knot_outside_delta_plus",
+      "expected_cmp": 1,
+      "result": {
+        "status": "OK",
+        "cmp": 1,
+        "near": false,
+        "part_id": 6,
+        "certificate": "global_lb_gt_delta2",
+        "lb_d2": "112591592304066642841281/28147497671065600000000000000",
+        "ub_d2": "400040001/100000000000000",
+        "splits": 64,
+        "heap_size": 776,
+        "duration_s": 0.213957
+      }
+    },
+    {
+      "name": "knot_outside_delta_minus",
+      "expected_cmp": -1,
+      "result": {
+        "status": "OK",
+        "cmp": -1,
+        "near": true,
+        "part_id": 6,
+        "certificate": "verified_boundary_witness_d2_lt_delta2",
+        "d2_witness": "399960001/100000000000000",
+        "lb_d2": "3233855689/6400000000000000",
+        "ub_d2": "399960001/100000000000000",
+        "witness_q": [
+          "7/50",
+          "1/50",
+          "0"
+        ],
+        "splits": 0,
+        "heap_size": 712,
+        "duration_s": 0.201211
+      }
+    }
+  ],
+  "all_ok": false,
+  "passed": 6,
+  "total": 8
+}

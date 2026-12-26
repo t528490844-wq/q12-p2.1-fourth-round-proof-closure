@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_unit_poly_selftest_v3\work\test_t4_poly.py", line 132, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_unit_poly_selftest_v3\work\test_t4_poly.py", line 46, in main
+    check("isolation_count_matches_sturm", len(iso) == P.sturm_roots_open(p_iso, F(0), F(4)) == 3)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_unit_poly_selftest_v3\work\test_t4_poly.py", line 20, in check
+    raise AssertionError(name)
+AssertionError: isolation_count_matches_sturm

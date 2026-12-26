@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_unit_poly_selftest_v4\work\test_t4_poly.py", line 132, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_unit_poly_selftest_v4\work\test_t4_poly.py", line 52, in main
+    iso2 = P.isolate_distinct_roots(pmid, (F(-2), F(3)))
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_unit_poly_selftest_v4\work\t4_poly.py", line 315, in isolate_distinct_roots
+    assert not (la < lb < ua) and lb != la and lb != ua
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

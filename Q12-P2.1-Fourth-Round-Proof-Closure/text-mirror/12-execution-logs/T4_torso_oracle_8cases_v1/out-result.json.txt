@@ -1,0 +1,176 @@
+{
+  "schema": "t4-torso-oracle-8cases/v1",
+  "results": [
+    {
+      "case_index": 0,
+      "tau": "0",
+      "yoff": "0",
+      "t3_ref_cmp": 1,
+      "t3_proto_status": "UNRESOLVED:side_c1_seg1_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg2_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg3_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg4_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg5_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg1_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg2_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg3_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg4_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg5_UNRESOLVED_SYMMETRY_BRANCH",
+      "t3_proto_cmp": null,
+      "t4_oracle": {
+        "status": "OK",
+        "cmp": 1,
+        "near": false,
+        "part_id": 6,
+        "certificate": "global_lb_gt_delta2",
+        "lb_d2": "47097227877538323739706516803945789/20282409603651670423947251286016000000",
+        "ub_d2": "2365740256169931246815765585052357/811296384146066816957890051440640000",
+        "splits": 0,
+        "heap_size": 712,
+        "duration_s": 0.164377
+      },
+      "agrees_with_t3_ref": true
+    },
+    {
+      "case_index": 1,
+      "tau": "0",
+      "yoff": "1/200",
+      "t3_ref_cmp": 1,
+      "t3_proto_status": "UNRESOLVED:side_c1_seg1_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg2_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg3_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg4_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg5_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg1_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg2_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg3_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg4_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg5_UNRESOLVED_SYMMETRY_BRANCH",
+      "t3_proto_cmp": null,
+      "t4_oracle": {
+        "status": "OK",
+        "cmp": 1,
+        "near": false,
+        "part_id": 6,
+        "certificate": "global_lb_gt_delta2",
+        "lb_d2": "43547806196899277362276083195445789/20282409603651670423947251286016000000",
+        "ub_d2": "2386022665773582899225314326856357/811296384146066816957890051440640000",
+        "splits": 0,
+        "heap_size": 712,
+        "duration_s": 0.164483
+      },
+      "agrees_with_t3_ref": true
+    },
+    {
+      "case_index": 2,
+      "tau": "0",
+      "yoff": "-1/200",
+      "t3_ref_cmp": 1,
+      "t3_proto_status": "UNRESOLVED:side_c1_seg1_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg2_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg3_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg4_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg5_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg1_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg2_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg3_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg4_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg5_UNRESOLVED_SYMMETRY_BRANCH",
+      "t3_proto_cmp": null,
+      "t4_oracle": {
+        "status": "OK",
+        "cmp": 1,
+        "near": false,
+        "part_id": 6,
+        "certificate": "global_lb_gt_delta2",
+        "lb_d2": "51660770038359955439774163924945789/20282409603651670423947251286016000000",
+        "ub_d2": "2386022665773583007311705383748357/811296384146066816957890051440640000",
+        "splits": 0,
+        "heap_size": 712,
+        "duration_s": 0.16675
+      },
+      "agrees_with_t3_ref": true
+    },
+    {
+      "case_index": 3,
+      "tau": "1/4",
+      "yoff": "0",
+      "t3_ref_cmp": 1,
+      "t3_proto_status": null,
+      "t3_proto_cmp": null,
+      "t4_oracle": {
+        "status": "OK",
+        "cmp": 1,
+        "near": false,
+        "part_id": 6,
+        "certificate": "global_lb_gt_delta2",
+        "lb_d2": "4857289462231776116021904658549/8112963841460668169578900514406400",
+        "ub_d2": "323970146104046149292561808072914800646321/142433221441643855552169572156047360000000000",
+        "splits": 0,
+        "heap_size": 712,
+        "duration_s": 0.168402
+      },
+      "agrees_with_t3_ref": true
+    },
+    {
+      "case_index": 4,
+      "tau": "1/4",
+      "yoff": "1/200",
+      "t3_ref_cmp": 1,
+      "t3_proto_status": "OK",
+      "t3_proto_cmp": -1,
+      "t4_oracle": {
+        "status": "OK",
+        "cmp": 1,
+        "near": false,
+        "part_id": 6,
+        "certificate": "global_lb_gt_delta2",
+        "lb_d2": "2691718591577986665208938056248541/5070602400912917605986812821504000000",
+        "ub_d2": "327530976640087242518713209055879550646321/142433221441643855552169572156047360000000000",
+        "splits": 0,
+        "heap_size": 712,
+        "duration_s": 0.170097
+      },
+      "agrees_with_t3_ref": true
+    },
+    {
+      "case_index": 5,
+      "tau": "1/4",
+      "yoff": "-1/200",
+      "t3_ref_cmp": 1,
+      "t3_proto_status": "OK",
+      "t3_proto_cmp": -1,
+      "t4_oracle": {
+        "status": "OK",
+        "cmp": 1,
+        "near": false,
+        "part_id": 6,
+        "certificate": "global_lb_gt_delta2",
+        "lb_d2": "5060113558268293720981302645509/8112963841460668169578900514406400",
+        "ub_d2": "327530976640087261494630238981481300646321/142433221441643855552169572156047360000000000",
+        "splits": 0,
+        "heap_size": 712,
+        "duration_s": 0.163912
+      },
+      "agrees_with_t3_ref": true
+    },
+    {
+      "case_index": 6,
+      "tau": "1/3",
+      "yoff": "0",
+      "t3_ref_cmp": 1,
+      "t3_proto_status": null,
+      "t3_proto_cmp": null,
+      "t4_oracle": {
+        "status": "OK",
+        "cmp": 1,
+        "near": false,
+        "part_id": 6,
+        "certificate": "global_lb_gt_delta2",
+        "lb_d2": "166925414314550453336266071534165621/507060240091291760598681282150400000000",
+        "ub_d2": "4036641635204186342419905933468750381/2028240960365167042394725128601600000000",
+        "splits": 2,
+        "heap_size": 714,
+        "duration_s": 0.164517
+      },
+      "agrees_with_t3_ref": true
+    },
+    {
+      "case_index": 7,
+      "tau": "1/3",
+      "yoff": "1/200",
+      "t3_ref_cmp": 1,
+      "t3_proto_status": "OK",
+      "t3_proto_cmp": -1,
+      "t4_oracle": {
+        "status": "OK",
+        "cmp": 1,
+        "near": false,
+        "part_id": 6,
+        "certificate": "global_lb_gt_delta2",
+        "lb_d2": "1825416864328650878587207900201/8112963841460668169578900514406400",
+        "ub_d2": "4087347659213315473443777787978750381/2028240960365167042394725128601600000000",
+        "splits": 2,
+        "heap_size": 714,
+        "duration_s": 0.165597
+      },
+      "agrees_with_t3_ref": true
+    }
+  ],
+  "agree_count": 8,
+  "total": 8,
+  "all_ok": true
+}

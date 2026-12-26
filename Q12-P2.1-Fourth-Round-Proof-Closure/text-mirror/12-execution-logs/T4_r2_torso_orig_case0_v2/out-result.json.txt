@@ -1,0 +1,59 @@
+{
+  "case_index": 0,
+  "case_meta": {
+    "part_id": 6,
+    "c_scale": "1",
+    "tau": "0",
+    "yoff": "0",
+    "p_exact": [
+      "8070450532247929/36028797018963968",
+      "3242591731706757/18014398509481984",
+      "0"
+    ],
+    "delta_exact": "3458764513820541/288230376151711744"
+  },
+  "p": [
+    "8070450532247929/36028797018963968",
+    "3242591731706757/18014398509481984",
+    "0"
+  ],
+  "delta": "3458764513820541/288230376151711744",
+  "prototype_sha_expected": "a293935b6b914068b46531445f04203809a1d26e7e63573d58bee47111e308ba",
+  "torso_near_exception": null,
+  "torso_near_result": {
+    "status": "UNRESOLVED:side_c1_seg1_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg2_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg3_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg4_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg5_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg1_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg2_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg3_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg4_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg5_UNRESOLVED_SYMMETRY_BRANCH",
+    "near": null,
+    "cmp": null,
+    "method": "torso_side_exact_flat_exact_curved_bnb",
+    "detail": {
+      "partial_cmp": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "duration_s": 0.076861,
+  "t3_recorded_status": "UNRESOLVED:side_c1_seg1_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg2_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg3_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg4_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg5_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg1_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg2_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg3_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg4_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg5_UNRESOLVED_SYMMETRY_BRANCH",
+  "t3_recorded_exception": null,
+  "t3_certified_ref_cmp": 1,
+  "all_ok": true
+}

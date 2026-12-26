@@ -1,0 +1,1013 @@
+{
+  "t4_environment": {
+    "python_version": "3.13.14 (main, Jun 11 2026, 04:04:46) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "node_version": "v22.23.4"
+  },
+  "wrapper_experiments": [
+    {
+      "argv": [
+        "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "-B",
+        "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\wrap_root\\formal-test-execution-logs\\run_single_logged.py",
+        "--id",
+        "t4_child_fail7",
+        "--cwd",
+        "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\wrap_root\\child_cwd",
+        "--pkg-dir",
+        "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\wrap_root\\child_cwd",
+        "--timeout",
+        "30",
+        "--",
+        "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "-B",
+        "-c",
+        "import sys; print('child exiting 7'); sys.exit(7)"
+      ],
+      "cwd": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\wrap_root",
+      "timeout_s": 60,
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 0.2819,
+      "stdout_tail": "{\"id\": \"t4_child_fail7\", \"exit_code\": 7, \"timed_out\": false, \"duration_s\": 0.1222, \"files_created\": [], \"files_modified\": []}\n",
+      "stderr_tail": "",
+      "meta_exit_code": 7,
+      "meta_timed_out": false,
+      "meta_python_version": "3.13.14",
+      "meta_log_sha_match": true,
+      "meta_keys": [
+        "command",
+        "created_file_sha256",
+        "cwd",
+        "duration_s",
+        "end_utc",
+        "exit_code",
+        "files_created",
+        "files_deleted",
+        "files_modified",
+        "id",
+        "log_bytes",
+        "log_file",
+        "log_sha256",
+        "modified_file_sha256",
+        "node_version",
+        "python_version",
+        "saved_artifacts",
+        "start_utc",
+        "timed_out",
+        "timeout_s"
+      ],
+      "meta_has_input_script_sha": false,
+      "finding_code": "WRAPPER_EXIT_0_WHEN_CHILD_EXIT_7"
+    },
+    {
+      "argv": [
+        "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "-B",
+        "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\wrap_root\\formal-test-execution-logs\\run_single_logged.py",
+        "--id",
+        "t4_child_timeout",
+        "--cwd",
+        "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\wrap_root\\child_cwd",
+        "--pkg-dir",
+        "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\wrap_root\\child_cwd",
+        "--timeout",
+        "1",
+        "--",
+        "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "-B",
+        "-c",
+        "import time; print('sleeping', flush=True); time.sleep(4)"
+      ],
+      "cwd": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\wrap_root",
+      "timeout_s": 30,
+      "returncode": 0,
+      "timed_out": false,
+      "duration_s": 1.1824,
+      "stdout_tail": "{\"id\": \"t4_child_timeout\", \"exit_code\": null, \"timed_out\": true, \"duration_s\": 1.0137, \"files_created\": [], \"files_modified\": []}\n",
+      "stderr_tail": "",
+      "meta_exit_code": null,
+      "meta_timed_out": true,
+      "finding_code": "WRAPPER_EXIT_0_ON_CHILD_TIMEOUT_AND_EXIT_CODE_NONE"
+    },
+    {
+      "argv": [
+        "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "-B",
+        "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\wrap_root\\formal-test-execution-logs\\run_single_logged.py",
+        "--id",
+        "t4_child_node_missing",
+        "--cwd",
+        "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\wrap_root\\child_cwd",
+        "--pkg-dir",
+        "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\wrap_root\\child_cwd",
+        "--timeout",
+        "30",
+        "--",
+        "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+        "-B",
+        "-c",
+        "open(r'C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\wrap_root\\child_cwd\\child_side_effect_marker.txt','w').write('child completed side effect')"
+      ],
+      "cwd": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\wrap_root",
+      "timeout_s": 30,
+      "returncode": 1,
+      "timed_out": false,
+      "duration_s": 0.2787,
+      "stdout_tail": "",
+      "stderr_tail": "e, text=True).stdout.strip(),\n                                                              ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\Lib\\subprocess.py\", line 554, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\Lib\\subprocess.py\", line 1039, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                        pass_fds, cwd, env,\n                        ^^^^^^^^^^^^^^^^^^^\n    ...<5 lines>...\n                        gid, gids, uid, umask,\n                        ^^^^^^^^^^^^^^^^^^^^^^\n                        start_new_session, process_group)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\Lib\\subprocess.py\", line 1554, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n                             # no special security\n                             ^^^^^^^^^^^^^^^^^^^^^\n    ...<4 lines>...\n                             cwd,\n                             ^^^^\n                             startupinfo)\n                             ^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] 系统找不到指定的文件。\n",
+      "child_marker_exists": true,
+      "meta_file_exists": false,
+      "finding_code": "NODE_VERSION_CALL_UNGUARDED_ORPHANS_CHILD_WITHOUT_META"
+    }
+  ],
+  "chain_runner_experiment": {
+    "argv": [
+      "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+      "-B",
+      "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\chain_root\\formal-test-execution-logs\\run_head_fixed_chain.py"
+    ],
+    "cwd": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\chain_root\\formal-test-execution-logs",
+    "timeout_s": 60,
+    "returncode": 0,
+    "timed_out": false,
+    "duration_s": 0.4219,
+    "stdout_tail": "{\"id\": \"T4_CHAIN_FAIL\", \"exit_code\": 3, \"timed_out\": false, \"duration_s\": 0.1244, \"files_created\": [], \"files_modified\": []}\nSTEP FAILED T4_CHAIN_FAIL 3\nCHAIN DONE False\n",
+    "stderr_tail": "",
+    "chain_index_content": [
+      {
+        "id": "T4_CHAIN_FAIL",
+        "script": "t4_fail_step.py",
+        "exit_code": 3,
+        "timed_out": false,
+        "duration_s": 0.1244,
+        "script_sha256_after": ""
+      }
+    ],
+    "chain_step_child_exit_code": 3,
+    "finding_code": "CHAIN_RUNNER_EXITS_0_ON_FAILED_STEP_AND_EMPTY_SCRIPT_SHA"
+  },
+  "head_crash_experiment": {
+    "returncode": 0,
+    "duration_s": 24.0929,
+    "timed_out": false,
+    "stdout_tail": "[case] tie_pole_top status=OK cmp=0 expect=0 ok=True\n[case] near_tie_pole_top_above status=OK cmp=1 expect=1 ok=True\n[case] near_tie_pole_top_below status=OK cmp=-1 expect=-1 ok=True\n[case] tie_pole_bottom status=OK cmp=0 expect=0 ok=True\n[case] near_tie_pole_bot_below status=OK cmp=1 expect=1 ok=True\n[case] near_tie_pole_bot_above status=OK cmp=-1 expect=-1 ok=True\n[xcheck] generic_ext_near old=OK/1 new=OK/1 agree=True\n[xcheck] generic_far old=OK/1 new=OK/1 agree=True\n[xcheck] head_center old=OK/1 new=OK/1 agree=True\n[xcheck] spurious_point old=OK/1 new=OK/1 agree=True\n[xcheck] sym_plane_yz old=OK/1 new=OK/1 agree=True\n[xcheck] sym_plane_xy old=OK/1 new=OK/1 agree=True\n{\"all_battery_ok\": true, \"all_cross_ok\": true}\nsaved: C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\matrix\\work\\sandbox_experiments\\head_fakeJ\\deliver\\v035\\s151\\Q12-P2.1-Second-Round-Full-Proof-Attack\\research\\results\\head-kkt-prototype-results.json\n",
+    "stderr_tail": "",
+    "script_sha256": "57d9fdb9d8a5cf2745d98faecc0bead7e5672441877dfb580cdb1430a3e7a2b9",
+    "script_unmodified_from_r2_research": true,
+    "result_json_created": true,
+    "line_122_source": "acc = iv(0)",
+    "note": "Added r2_research/vendor/*.py next to head_kkt_prototype.py in private research/ dir because script imports exact_math at L71 BEFORE inserting relative vendor path at L74."
+  },
+  "unified_comparator_experiments": {
+    "original_script_sha256": "c91d8e499f3c5a2f82a7eefb6ebc58ee07dc1afb56c08c65834d9a5004683cdf",
+    "patched_script_sha256": "2348d6de41af6aa4340ef1f89aec35c9eb437ceef216288e514ffa8297084c3b",
+    "patch_note": "Only J_PROJECT constant changed to private sandbox project/q12; ruleVersion.js & hash.js copied unmodified from T3 fakeJ sandbox (ruleVersion sha verified 8e32cc76...).",
+    "runs": [
+      {
+        "argv": [
+          "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+          "-B",
+          "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\ucmp_root\\spec\\scripts\\unified_comparator_spec_verify.py"
+        ],
+        "cwd": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\ucmp_root\\spec\\scripts",
+        "timeout_s": 120,
+        "returncode": 0,
+        "timed_out": false,
+        "duration_s": 0.2412,
+        "stdout_tail": "WROTE C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\matrix\\work\\sandbox_experiments\\ucmp_root\\spec\\unified-comparator-verification.json\nall_ok = True | tie36 = 36 | agg363 = 363 | mutants rejected = 20\n",
+        "stderr_tail": "",
+        "case_tag": "C1_normal_clean",
+        "python_flag": "-B",
+        "schema_mutated_additionalProperties_true": false,
+        "output_json_exists": true,
+        "output_all_ok": true,
+        "output_extra_proof_kind_mutant": null,
+        "output_json_sha256": "2d0c2a472bfdf481e1cc6bfc92e98f675d5337286d19cfea5507ec4e94532ac0",
+        "assertions_effective_count_estimate": "nonzero (AST Assert nodes active)"
+      },
+      {
+        "argv": [
+          "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+          "-O",
+          "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\ucmp_root\\spec\\scripts\\unified_comparator_spec_verify.py"
+        ],
+        "cwd": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\ucmp_root\\spec\\scripts",
+        "timeout_s": 120,
+        "returncode": 0,
+        "timed_out": false,
+        "duration_s": 0.6006,
+        "stdout_tail": "WROTE C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\matrix\\work\\sandbox_experiments\\ucmp_root\\spec\\unified-comparator-verification.json\nall_ok = True | tie36 = 36 | agg363 = 363 | mutants rejected = 20\n",
+        "stderr_tail": "",
+        "case_tag": "C2_python_O_clean",
+        "python_flag": "-O",
+        "schema_mutated_additionalProperties_true": false,
+        "output_json_exists": true,
+        "output_all_ok": true,
+        "output_extra_proof_kind_mutant": null,
+        "output_json_sha256": "2d0c2a472bfdf481e1cc6bfc92e98f675d5337286d19cfea5507ec4e94532ac0",
+        "assertions_effective_count_estimate": 0
+      },
+      {
+        "argv": [
+          "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+          "-B",
+          "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\ucmp_root\\spec\\scripts\\unified_comparator_spec_verify.py"
+        ],
+        "cwd": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\ucmp_root\\spec\\scripts",
+        "timeout_s": 120,
+        "returncode": 1,
+        "timed_out": false,
+        "duration_s": 0.227,
+        "stdout_tail": "",
+        "stderr_tail": "Traceback (most recent call last):\n  File \"C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\matrix\\work\\sandbox_experiments\\ucmp_root\\spec\\scripts\\unified_comparator_spec_verify.py\", line 839, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\matrix\\work\\sandbox_experiments\\ucmp_root\\spec\\scripts\\unified_comparator_spec_verify.py\", line 756, in main\n    assert not ok, f\"mutant {name} unexpectedly accepted\"\n           ^^^^^^\nAssertionError: mutant extra_proof_kind_field unexpectedly accepted\n",
+        "case_tag": "C3_normal_mutated_schema_extraProps",
+        "python_flag": "-B",
+        "schema_mutated_additionalProperties_true": true,
+        "output_json_exists": false,
+        "output_all_ok": null,
+        "output_extra_proof_kind_mutant": null,
+        "output_json_sha256": null,
+        "assertions_effective_count_estimate": "nonzero (AST Assert nodes active)"
+      },
+      {
+        "argv": [
+          "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+          "-O",
+          "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\ucmp_root\\spec\\scripts\\unified_comparator_spec_verify.py"
+        ],
+        "cwd": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\ucmp_root\\spec\\scripts",
+        "timeout_s": 120,
+        "returncode": 0,
+        "timed_out": false,
+        "duration_s": 0.3042,
+        "stdout_tail": "WROTE C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\matrix\\work\\sandbox_experiments\\ucmp_root\\spec\\unified-comparator-verification.json\nall_ok = True | tie36 = 36 | agg363 = 363 | mutants rejected = 20\n",
+        "stderr_tail": "",
+        "case_tag": "C4_python_O_mutated_schema_extraProps",
+        "python_flag": "-O",
+        "schema_mutated_additionalProperties_true": true,
+        "output_json_exists": true,
+        "output_all_ok": true,
+        "output_extra_proof_kind_mutant": null,
+        "output_json_sha256": "ec4a7c4a3270c187f537b399b0a754ec896fa6533a5843eec4cec45fd267d04a",
+        "assertions_effective_count_estimate": 0
+      }
+    ]
+  },
+  "static_ast_summary": {
+    "total_py_files_parsed": 105,
+    "syntax_errors": [],
+    "total_bare_assert_nodes": 523,
+    "explicit_exit_0_occurrences": [],
+    "top_scripts_by_assert_count": [
+      [
+        "t3_full_tree/strict-iff-comparator-unified-spec/scripts/unified_comparator_spec_verify.py",
+        47
+      ],
+      [
+        "r2_prototypes/vendor_p2/exact_math.py",
+        19
+      ],
+      [
+        "r2_research/vendor/exact_math.py",
+        19
+      ],
+      [
+        "t3_full_tree/HEAD-resultant-degree-proof/history_superseded/fix15_factor2_bug__head_symmetry_axis_drift_verify.py",
+        19
+      ],
+      [
+        "t3_full_tree/HEAD-resultant-degree-proof/history_superseded/fix16_sin_num_factor_bug__head_symmetry_axis_drift_verify.py",
+        19
+      ],
+      [
+        "t3_full_tree/HEAD-resultant-degree-proof/scripts/exact_math.py",
+        19
+      ],
+      [
+        "t3_full_tree/HEAD-resultant-degree-proof/scripts/head_symmetry_axis_drift_verify.py",
+        19
+      ],
+      [
+        "t3_full_tree/TORSO-proof-closure/scripts/vendor_torso/exact_math.py",
+        19
+      ],
+      [
+        "t3_full_tree/formal-test-execution-logs/sandbox/fakeJ/deliver/v035/s151/q12-p1-adjudication-integration-p2-1-research/scripts/exact_math.py",
+        19
+      ],
+      [
+        "t3_full_tree/HEAD-resultant-degree-proof/history_superseded/fix14_closure_bug__head_symmetry_axis_drift_verify.py",
+        18
+      ],
+      [
+        "t3_full_tree/TORSO-proof-closure/scripts/torso_erratum_and_static_verify.py",
+        18
+      ],
+      [
+        "t3_full_tree/HEAD-resultant-degree-proof/scripts/head_full_boundary_exact_verify.py",
+        16
+      ],
+      [
+        "t3_full_tree/CLAV-boundary-set-proof/scripts/clav_set_verification.py",
+        12
+      ],
+      [
+        "t3_full_tree/HEAD-resultant-degree-proof/history_superseded/superseded_seam_no_G_factor__head_full_boundary_exact_verify.py",
+        11
+      ],
+      [
+        "t3_full_tree/HEAD-resultant-degree-proof/scripts/head_lagrange36_corrected.py",
+        11
+      ]
+    ],
+    "findings_by_kind": {
+      "except_pass": 2
+    },
+    "specific_prototype_ast": {
+      "torso_near_ast": {
+        "file": "r2_prototypes\\q12_exact_prototype.py",
+        "func": "torso_near",
+        "def_lineno": 1129,
+        "ast_Try_count": 0,
+        "point_roots_Load_lines": [],
+        "point_roots_Store_lines": []
+      },
+      "torso_lateral_candidates_ast": {
+        "file": "r2_prototypes\\vendor_p2\\torso_exact.py",
+        "func": "torso_lateral_candidates",
+        "def_lineno": 1162,
+        "ast_Try_count": 0,
+        "point_roots_Load_lines": [],
+        "point_roots_Store_lines": [
+          1200,
+          1314
+        ]
+      },
+      "torso_lateral_candidates_func_lineno_expected": 1162
+    }
+  },
+  "ast_full_scan_json": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/work/sandbox_experiments\\static_ast_scan.json",
+  "ast_full_scan_sha256": "ed1331762ecde201214a26cd5953ab8609f973e34105f6eff837a2a243e5ed1c",
+  "source_line_snippets": {
+    "run_single_logged_45_55_and_78_90": [
+      {
+        "line": 45,
+        "code": "log_path = os.path.join(HERE, args.id + \".log\")"
+      },
+      {
+        "line": 46,
+        "code": "timed_out, exit_code = False, None"
+      },
+      {
+        "line": 47,
+        "code": "with open(log_path, \"w\", encoding=\"utf-8\", newline=\"\\n\") as lf:"
+      },
+      {
+        "line": 48,
+        "code": "    lf.write(\"=== COMMAND: \" + \" \".join(cmd) + \"\\n=== CWD: \" + args.cwd + \"\\n=== START_UTC: \" + start_iso + \"\\n\\n\")"
+      },
+      {
+        "line": 49,
+        "code": "    lf.flush()"
+      },
+      {
+        "line": 50,
+        "code": "    try:"
+      },
+      {
+        "line": 51,
+        "code": "        p = subprocess.run(cmd, cwd=args.cwd, env=env, stdout=lf, stderr=subprocess.STDOUT, timeout=args.timeout)"
+      },
+      {
+        "line": 52,
+        "code": "        exit_code = p.returncode"
+      },
+      {
+        "line": 53,
+        "code": "    except subprocess.TimeoutExpired:"
+      },
+      {
+        "line": 54,
+        "code": "        timed_out = True"
+      },
+      {
+        "line": 55,
+        "code": "        lf.write(\"\\n=== TIMEOUT EXPIRED AFTER %s s ===\\n\" % args.timeout)"
+      },
+      {
+        "line": 78,
+        "code": "rec = {"
+      },
+      {
+        "line": 79,
+        "code": "    \"id\": args.id, \"command\": cmd, \"cwd\": args.cwd, \"timeout_s\": args.timeout,"
+      },
+      {
+        "line": 80,
+        "code": "    \"python_version\": sys.version.split()[0], \"node_version\": subprocess.run([\"node\", \"--version\"], capture_output=True, text=True).stdout.strip(),"
+      },
+      {
+        "line": 81,
+        "code": "    \"start_utc\": start_iso, \"end_utc\": end_iso, \"duration_s\": dur,"
+      },
+      {
+        "line": 82,
+        "code": "    \"exit_code\": exit_code, \"timed_out\": timed_out,"
+      },
+      {
+        "line": 83,
+        "code": "    \"log_file\": os.path.basename(log_path), \"log_sha256\": sha256_file(log_path), \"log_bytes\": os.path.getsize(log_path),"
+      },
+      {
+        "line": 84,
+        "code": "    \"files_created\": created, \"files_modified\": modified, \"files_deleted\": deleted,"
+      },
+      {
+        "line": 85,
+        "code": "    \"created_file_sha256\": {k: after[k] for k in created}, \"modified_file_sha256\": {k: after[k] for k in modified},"
+      },
+      {
+        "line": 86,
+        "code": "    \"saved_artifacts\": saved,"
+      },
+      {
+        "line": 87,
+        "code": "}"
+      },
+      {
+        "line": 88,
+        "code": "with open(os.path.join(HERE, args.id + \".meta.json\"), \"w\", encoding=\"utf-8\", newline=\"\\n\") as mf:"
+      },
+      {
+        "line": 89,
+        "code": "    json.dump(rec, mf, ensure_ascii=False, indent=1)"
+      },
+      {
+        "line": 90,
+        "code": "print(json.dumps({k: rec[k] for k in (\"id\", \"exit_code\", \"timed_out\", \"duration_s\", \"files_created\", \"files_modified\")}, ensure_ascii=False))"
+      }
+    ],
+    "run_head_fixed_chain_14_25": [
+      {
+        "line": 14,
+        "code": "    (\"OWNFIX_head_symbolic_lc_and_globalmin\", \"head_symbolic_lc_and_globalmin.py\", 180),"
+      },
+      {
+        "line": 15,
+        "code": "    (\"OWNFIX_head_numeric_pattern\", \"head_numeric_pattern.py\", 120),"
+      },
+      {
+        "line": 16,
+        "code": "    (\"OWNFIX_head_degree_bounds\", \"head_degree_bounds.py\", 300),"
+      },
+      {
+        "line": 17,
+        "code": "    (\"OWNFIX_head_formal_sylvester_verify\", \"head_formal_sylvester_verify.py\", 1800),"
+      },
+      {
+        "line": 18,
+        "code": "    (\"OWNFIX_head_modular_3prime_check\", \"head_modular_3prime_check.py\", 1200),"
+      },
+      {
+        "line": 19,
+        "code": "]"
+      },
+      {
+        "line": 20,
+        "code": "chain_summary = []"
+      },
+      {
+        "line": 21,
+        "code": "for jid, script, to in STEPS:"
+      },
+      {
+        "line": 22,
+        "code": "    argv = [PY, \"-X\", \"utf8\", \"-u\", \"-B\", os.path.join(SDIR, script)]"
+      },
+      {
+        "line": 23,
+        "code": "    runner = [PY, \"-X\", \"utf8\", \"-B\", os.path.join(HERE, \"run_single_logged.py\"),"
+      },
+      {
+        "line": 24,
+        "code": "              \"--id\", jid, \"--cwd\", SDIR, \"--pkg-dir\", HDIR, \"--timeout\", str(to), \"--\"] + argv"
+      },
+      {
+        "line": 25,
+        "code": "    p = subprocess.run(runner, cwd=HERE)"
+      }
+    ],
+    "q12_exact_prototype_seam_1154_1167": [
+      {
+        "line": 1154,
+        "code": "        # seam circles at y boundaries (exact rational R(y) at all four seams)"
+      },
+      {
+        "line": 1155,
+        "code": "        for yseam in (F(-12, 100), F(2, 100), F(18, 100), F(34, 100)):"
+      },
+      {
+        "line": 1156,
+        "code": "            if yseam < ymin or (ymax is not None and yseam > ymax):"
+      },
+      {
+        "line": 1157,
+        "code": "                continue"
+      },
+      {
+        "line": 1158,
+        "code": "            if yseam >= F(17, 50):"
+      },
+      {
+        "line": 1159,
+        "code": "                Rs = F(28, 125) - F(7, 250) * _smoothstep(F(17, 50), F(1, 2), yseam)"
+      },
+      {
+        "line": 1160,
+        "code": "            elif yseam >= F(9, 50):"
+      },
+      {
+        "line": 1161,
+        "code": "                Rs = F(17, 100) + F(27, 500)"
+      },
+      {
+        "line": 1162,
+        "code": "            elif yseam >= F(1, 50):"
+      },
+      {
+        "line": 1163,
+        "code": "                Rs = F(7, 50) + F(3, 100) * _smoothstep(F(1, 50), F(9, 50), yseam)"
+      },
+      {
+        "line": 1164,
+        "code": "            else:"
+      },
+      {
+        "line": 1165,
+        "code": "                Rs = F(7, 50) + F(9, 500) * _smoothstep(F(1, 50), F(-3, 25), yseam)"
+      },
+      {
+        "line": 1166,
+        "code": "            cc = _ellipse_circle_cmp(px, pz, Rs, F(31, 50), c, (py - yseam) ** 2, F(delta) ** 2)"
+      },
+      {
+        "line": 1167,
+        "code": "            cmps.extend(cc)"
+      }
+    ],
+    "q12_exact_prototype_top_cmp0_1044_1050": [
+      {
+        "line": 1044,
+        "code": "        v = check_point(x)"
+      },
+      {
+        "line": 1045,
+        "code": "        if v is not None and (best_ub is None or v < best_ub):"
+      },
+      {
+        "line": 1046,
+        "code": "            best_ub = v"
+      },
+      {
+        "line": 1047,
+        "code": "    if best_ub is not None and best_ub <= delta2:"
+      },
+      {
+        "line": 1048,
+        "code": "        return dict(status=\"OK\", near=True, cmp=(0 if best_ub == delta2 else -1),"
+      },
+      {
+        "line": 1049,
+        "code": "                    method=\"torso_curved_top_bnb\", detail={\"witness_d2\": str(best_ub)})"
+      },
+      {
+        "line": 1050,
+        "code": "    # interval lower bound for x interval"
+      }
+    ],
+    "torso_exact_denom_1234_1239": [
+      {
+        "line": 1234,
+        "code": "                # unique root of E1_sf in (l,u): certified interval refinement fast path,"
+      },
+      {
+        "line": 1235,
+        "code": "                # primitive-integer gcd/Sturm exact fallback for ties."
+      },
+      {
+        "line": 1236,
+        "code": "                for den in (AN, D2AN):"
+      },
+      {
+        "line": 1237,
+        "code": "                    if em.sturm_roots_in_open(em.sturm_chain(em.squarefree_part(den)), l, u) != 0:"
+      },
+      {
+        "line": 1238,
+        "code": "                        raise AssertionError(\"denominator zero inside candidate interval\")"
+      },
+      {
+        "line": 1239,
+        "code": "                s, rl, ru = _sign_poly_candidate(E1_sf, H, A, N, y, px, py, pz, l, u, delta2)"
+      }
+    ],
+    "torso_exact_pointr_1314_1342": [
+      {
+        "line": 1314,
+        "code": "    intervals, point_roots = isolate_unit_int(res_int)"
+      },
+      {
+        "line": 1315,
+        "code": "    cmps = []"
+      },
+      {
+        "line": 1316,
+        "code": "    unresolved = 0"
+      },
+      {
+        "line": 1317,
+        "code": "    for (l, u) in intervals:"
+      },
+      {
+        "line": 1318,
+        "code": "        if l == u:"
+      },
+      {
+        "line": 1319,
+        "code": "            # rational u root; t is algebraic root of S(t)=u^p -> solve exactly via Sturm"
+      },
+      {
+        "line": 1320,
+        "code": "            # distance sign: interval evaluate at small box around u and t"
+      },
+      {
+        "line": 1321,
+        "code": "            u_iv = Iv(l, l)"
+      },
+      {
+        "line": 1322,
+        "code": "            tl, th = _bracket_t_for_u_interval(seg, l, l)"
+      },
+      {
+        "line": 1323,
+        "code": "            t_iv = Iv(tl, th)"
+      },
+      {
+        "line": 1324,
+        "code": "            d2_iv = eval_candidate_distance_sq_frac(seg, px, py, pz, t_iv, u_iv)"
+      },
+      {
+        "line": 1325,
+        "code": "            if d2_iv is None:"
+      },
+      {
+        "line": 1326,
+        "code": "                continue"
+      },
+      {
+        "line": 1327,
+        "code": "            s = _sign_iv_vs(d2_iv, delta2)"
+      },
+      {
+        "line": 1328,
+        "code": "            if s is None:"
+      },
+      {
+        "line": 1329,
+        "code": "                unresolved += 1"
+      },
+      {
+        "line": 1330,
+        "code": "                continue"
+      },
+      {
+        "line": 1331,
+        "code": "            cmps.append(s)"
+      },
+      {
+        "line": 1332,
+        "code": "            out[\"roots\"].append({\"type\": \"point_u\", \"u\": str(l), \"cmp\": s})"
+      },
+      {
+        "line": 1333,
+        "code": "            continue"
+      },
+      {
+        "line": 1334,
+        "code": "        # refine box (u interval, t bracket) until distance interval excludes delta^2 or budget exhausted"
+      },
+      {
+        "line": 1335,
+        "code": "        ul, uh = l, u"
+      },
+      {
+        "line": 1336,
+        "code": "        tl, th = _bracket_t_for_u_interval(seg, ul, uh)"
+      },
+      {
+        "line": 1337,
+        "code": "        decided = None"
+      },
+      {
+        "line": 1338,
+        "code": "        for it in range(80):"
+      },
+      {
+        "line": 1339,
+        "code": "            d2_iv = eval_candidate_distance_sq_frac(seg, px, py, pz, Iv(tl, th), Iv(ul, uh))"
+      },
+      {
+        "line": 1340,
+        "code": "            if d2_iv is None:"
+      },
+      {
+        "line": 1341,
+        "code": "                decided = \"skip\""
+      },
+      {
+        "line": 1342,
+        "code": "                break"
+      }
+    ],
+    "torso_exact_skip_continue_1358_1365": [
+      {
+        "line": 1358,
+        "code": "                uh = um"
+      },
+      {
+        "line": 1359,
+        "code": "            else:"
+      },
+      {
+        "line": 1360,
+        "code": "                ul = um"
+      },
+      {
+        "line": 1361,
+        "code": "            tl, th = _bracket_t_for_u_interval(seg, ul, uh)"
+      },
+      {
+        "line": 1362,
+        "code": "        if decided == \"skip\":"
+      },
+      {
+        "line": 1363,
+        "code": "            continue"
+      },
+      {
+        "line": 1364,
+        "code": "        if decided is None:"
+      },
+      {
+        "line": 1365,
+        "code": "            # maybe ul==uh point root after midpoint hit"
+      }
+    ],
+    "torso_exact_default_OK_1168_1175": [
+      {
+        "line": 1168,
+        "code": "    For fractional segments: root isolation exact (uniformizer resultant); distance-vs-delta"
+      },
+      {
+        "line": 1169,
+        "code": "    sign certified by rational interval refinement with fail-closed UNRESOLVED_NEAR_TIE."
+      },
+      {
+        "line": 1170,
+        "code": "    \"\"\""
+      },
+      {
+        "line": 1171,
+        "code": "    px, py, pz = [Fraction(x) for x in p]"
+      },
+      {
+        "line": 1172,
+        "code": "    delta2 = Fraction(delta) ** 2"
+      },
+      {
+        "line": 1173,
+        "code": "    out = {\"seg\": seg[\"seg\"], \"kind\": seg[\"kind\"], \"status\": \"OK\", \"near\": False, \"cmp\": 1,"
+      },
+      {
+        "line": 1174,
+        "code": "           \"candidate_count\": 0, \"roots\": [], \"proof\": None, \"cut_unresolved\": 0}"
+      },
+      {
+        "line": 1175,
+        "code": "    if px == 0 and pz == 0:"
+      }
+    ],
+    "exact_frustum_101pts_164_170": [
+      {
+        "line": 164,
+        "code": ""
+      },
+      {
+        "line": 165,
+        "code": "    # End disks (exact membership of rho_p <= rA etc. decided by rho2 vs rA^2)"
+      },
+      {
+        "line": 166,
+        "code": "    rA = c"
+      },
+      {
+        "line": 167,
+        "code": "    rB = a + b + c"
+      },
+      {
+        "line": 168,
+        "code": "    assert rA > 0 and rB > 0 and all(r_poly_val > 0 for r_poly_val in [c + b * Fraction(i, 100) + a * Fraction(i, 100) ** 2 for i in range(101)]), \"nonpositive radius\""
+      },
+      {
+        "line": 169,
+        "code": "    # bottom disk t=0"
+      },
+      {
+        "line": 170,
+        "code": "    if rho2 <= rA * rA:"
+      }
+    ],
+    "head_kkt_ry_118_124": [
+      {
+        "line": 118,
+        "code": ""
+      },
+      {
+        "line": 119,
+        "code": ""
+      },
+      {
+        "line": 120,
+        "code": "def biv_eval_interval(A, bx, by):"
+      },
+      {
+        "line": 121,
+        "code": "    \"\"\"A(bx,by) = Σ_j by^j·A_j(bx)，精确 Fraction 区间（行内先 Horner 于 bx）。\"\"\""
+      },
+      {
+        "line": 122,
+        "code": "    acc = iv(0)"
+      },
+      {
+        "line": 123,
+        "code": "    for j in range(len(A) - 1, -1, -1):"
+      },
+      {
+        "line": 124,
+        "code": "        acc = iv_add(iv_mul(acc, by), xc.iv_poly_eval(em.trim(A[j]), bx))"
+      }
+    ],
+    "unified_comparator_hardcode_all_ok": [
+      {
+        "line": 818,
+        "code": "    # x = 2^-1074 tiny positive, d_P = R - x, d_P > δ => cmp = +1"
+      },
+      {
+        "line": 819,
+        "code": "    assert cmp_min_sub == 1"
+      },
+      {
+        "line": 820,
+        "code": ""
+      },
+      {
+        "line": 821,
+        "code": "    all_ok = True"
+      },
+      {
+        "line": 822,
+        "code": "    result = {"
+      },
+      {
+        "line": 823,
+        "code": "        \"schema\": \"q12-t3-unified-comparator-verification/v1\","
+      },
+      {
+        "line": 824,
+        "code": "        \"research_only\": True,"
+      },
+      {
+        "line": 825,
+        "code": "        \"production_files_modified\": False,"
+      },
+      {
+        "line": 826,
+        "code": "        \"schema_file_sha256\": sha256_file(SCHEMA_PATH),"
+      },
+      {
+        "line": 827,
+        "code": "        \"ruleVersion_js_sha256\": sha256_file(rv_path),"
+      },
+      {
+        "line": 828,
+        "code": "        \"delta_constants\": delta_info,"
+      },
+      {
+        "line": 829,
+        "code": "        \"checks\": checks,"
+      },
+      {
+        "line": 830,
+        "code": "        \"all_ok\": all_ok,"
+      },
+      {
+        "line": 831,
+        "code": "    }"
+      },
+      {
+        "line": 832,
+        "code": "    with open(OUT_PATH, \"w\", encoding=\"utf-8\", newline=\"\\n\") as f:"
+      },
+      {
+        "line": 833,
+        "code": "        json.dump(result, f, ensure_ascii=False, indent=2)"
+      }
+    ],
+    "boundary_suite_global_ev_bool_644_652": [
+      {
+        "line": 644,
+        "code": "# Cross-evidence global checks tied to defect claims in counterexample library"
+      },
+      {
+        "line": 645,
+        "code": "check(0, \"GLOBAL-EVID\", \"TORSO_phantom_counterexample_confirmed_flag\", tp.get(\"counterexample_confirmed\") is True)"
+      },
+      {
+        "line": 646,
+        "code": "check(0, \"GLOBAL-EVID\", \"TORSO_erratum_verification_all_ok_true\", te.get(\"all_ok\") is True)"
+      },
+      {
+        "line": 647,
+        "code": "check(0, \"GLOBAL-EVID\", \"TORSO_skip_instrument_point_roots_never_read_statically_proved\", (tsk.get(\"static_ast_audit\", {}).get(\"point_roots_never_read_proved\") is True) and tsk.get(\"any_skip_continue_executed\") is False and tsk.get(\"max_eq_if_body_executions\") == 0)"
+      },
+      {
+        "line": 648,
+        "code": "check(0, \"GLOBAL-EVID\", \"unified_comparator_verification_all_ok_true\", ucv.get(\"all_ok\") is True)"
+      },
+      {
+        "line": 649,
+        "code": "check(0, \"GLOBAL-EVID\", \"144_obligations_formal_certificate_all_NOT_PROVEN_and_formal_test_NOT_RUN\", o144[\"formal_software_certificate_status_counts\"] == {\"NOT-PROVEN\": 144} and o144[\"formal_test_status_counts\"] == {\"NOT-RUN\": 144})"
+      },
+      {
+        "line": 650,
+        "code": "check(0, \"GLOBAL-EVID\", \"HAND_nonconvexity_all_20_segments_flag\", hnc.get(\"all_20_segments_nonconvex_certified\") is True)"
+      },
+      {
+        "line": 651,
+        "code": "check(0, \"GLOBAL-EVID\", \"CLAV_set_verification_all_ok_true\", clav_ver.get(\"all_ok\") is True)"
+      },
+      {
+        "line": 652,
+        "code": ""
+      }
+    ],
+    "torso_witness_dead_loop_58_68": [
+      {
+        "line": 58,
+        "code": "        y = F(-3, 10) + (F(1, 2) - F(-3, 10)) * F(i, 1999)"
+      },
+      {
+        "line": 59,
+        "code": "        # use exact rational R only at knots; for general rational y use conservative lateral ellipse bound via ref R_interval endpoints + margin"
+      },
+      {
+        "line": 60,
+        "code": "        riv = ref.R_interval(ref.IV(y, y))"
+      },
+      {
+        "line": 61,
+        "code": "        # upper bound on R(y) from interval: to get a genuine boundary point we only use knot y values with exact R"
+      },
+      {
+        "line": 62,
+        "code": "    for yk in [F(-3, 10), F(-3, 25), F(1, 50), F(9, 50), F(17, 50), F(1, 2)]:"
+      },
+      {
+        "line": 63,
+        "code": "        Rk = ref.R_exact(yk)"
+      },
+      {
+        "line": 64,
+        "code": "        for k in range(720):"
+      },
+      {
+        "line": 65,
+        "code": "            tau_k = F(-1) + F(2 * k, 719)"
+      },
+      {
+        "line": 66,
+        "code": "            qx = Rk * (1 - tau_k * tau_k) / (1 + tau_k * tau_k)"
+      },
+      {
+        "line": 67,
+        "code": "            qz = D * Rk * (2 * tau_k) / (1 + tau_k * tau_k)"
+      },
+      {
+        "line": 68,
+        "code": "            d2 = (qx - pF[0]) ** 2 + (yk - pF[1]) ** 2 + (qz - pF[2]) ** 2"
+      }
+    ]
+  }
+}

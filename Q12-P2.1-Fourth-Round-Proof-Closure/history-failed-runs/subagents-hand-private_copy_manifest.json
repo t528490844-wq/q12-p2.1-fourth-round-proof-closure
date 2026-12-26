@@ -1,0 +1,155 @@
+{
+  "count": 25,
+  "files": [
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_prototypes\\q12_exact_prototype.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\q12_exact_prototype.py",
+      "src_sha256": "a293935b6b914068b46531445f04203809a1d26e7e63573d58bee47111e308ba",
+      "dst_sha256": "a293935b6b914068b46531445f04203809a1d26e7e63573d58bee47111e308ba"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_research\\vendor\\exact_frustum.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\vendor\\exact_frustum.py",
+      "src_sha256": "12d7d1d53441f077f24c8414fa006478bdf77994dac300bd19dcd7763eeaa5ee",
+      "dst_sha256": "12d7d1d53441f077f24c8414fa006478bdf77994dac300bd19dcd7763eeaa5ee"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_research\\vendor\\exact_math.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\vendor\\exact_math.py",
+      "src_sha256": "fd4362d42adfe750e4dcb2aa427cd3ece7b432bb1c149f26c9e6811a7943c10d",
+      "dst_sha256": "fd4362d42adfe750e4dcb2aa427cd3ece7b432bb1c149f26c9e6811a7943c10d"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_research\\vendor\\fia_interval.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\vendor\\fia_interval.py",
+      "src_sha256": "c3c9e59b83df350dbbedbb8770d237531cc3cb668150a18682272b306a4aae2c",
+      "dst_sha256": "c3c9e59b83df350dbbedbb8770d237531cc3cb668150a18682272b306a4aae2c"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_research\\vendor\\kfield.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\vendor\\kfield.py",
+      "src_sha256": "29169d2a1e4e63abe72c885a3c4c827ae18eb345f4f5ddae843df348a80b2459",
+      "dst_sha256": "29169d2a1e4e63abe72c885a3c4c827ae18eb345f4f5ddae843df348a80b2459"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_research\\vendor\\p2_exact_algorithms.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\vendor\\p2_exact_algorithms.py",
+      "src_sha256": "a064df69fbab34547479749f59892c63e54e2722738eaa5ce0fe93869604ebc3",
+      "dst_sha256": "a064df69fbab34547479749f59892c63e54e2722738eaa5ce0fe93869604ebc3"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_research\\vendor\\palm_exact.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\vendor\\palm_exact.py",
+      "src_sha256": "e062f1819f3bbc49e918c2a2433a81baf2723e12ac259bf7c291c0112535f3dd",
+      "dst_sha256": "e062f1819f3bbc49e918c2a2433a81baf2723e12ac259bf7c291c0112535f3dd"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_research\\vendor\\quadratic_field.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\vendor\\quadratic_field.py",
+      "src_sha256": "c750e6e7899f278e1cdc3030a43472302d3ea0f4650d5ee14b86e590045d00c5",
+      "dst_sha256": "c750e6e7899f278e1cdc3030a43472302d3ea0f4650d5ee14b86e590045d00c5"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_research\\vendor\\torso_exact.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\vendor\\torso_exact.py",
+      "src_sha256": "be47a0378910af49cb1675a0d3674bb296883cc062a05c0ded15b3b9441a9974",
+      "dst_sha256": "be47a0378910af49cb1675a0d3674bb296883cc062a05c0ded15b3b9441a9974"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_research\\vendor\\torso_symmetry.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\vendor\\torso_symmetry.py",
+      "src_sha256": "5103051b8e757600455625d9174908469722d8ad486ec145a93d22c5b8f907e3",
+      "dst_sha256": "5103051b8e757600455625d9174908469722d8ad486ec145a93d22c5b8f907e3"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_research\\vendor\\verify_head_spurious_point.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\vendor\\verify_head_spurious_point.py",
+      "src_sha256": "ffe9a8339a17131dc5d31f740d218bdf88e2fd20334b58ed580d3ef531be50ad",
+      "dst_sha256": "ffe9a8339a17131dc5d31f740d218bdf88e2fd20334b58ed580d3ef531be50ad"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_research\\hand_prototype.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\hand_prototype.py",
+      "src_sha256": "d7a0904a0ef439541b4a158a8a5e367bac062ea649197e1857835517c8ffbec7",
+      "dst_sha256": "d7a0904a0ef439541b4a158a8a5e367bac062ea649197e1857835517c8ffbec7"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_research\\combo_battery.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\combo_battery.py",
+      "src_sha256": "3e4638a633051c5b42d4bad7481b4178c43cba588223c057f4ebfbfeacc1ff56",
+      "dst_sha256": "3e4638a633051c5b42d4bad7481b4178c43cba588223c057f4ebfbfeacc1ff56"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_research\\_combo_fix1.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\_combo_fix1.py",
+      "src_sha256": "9215773ab1f3ab68598df1dc2db69f17d4a839821e3323c430752ce066c3a2c0",
+      "dst_sha256": "9215773ab1f3ab68598df1dc2db69f17d4a839821e3323c430752ce066c3a2c0"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_research\\head_kkt_prototype.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\head_kkt_prototype.py",
+      "src_sha256": "57d9fdb9d8a5cf2745d98faecc0bead7e5672441877dfb580cdb1430a3e7a2b9",
+      "dst_sha256": "57d9fdb9d8a5cf2745d98faecc0bead7e5672441877dfb580cdb1430a3e7a2b9"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_research\\clav_gamma_prototype.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\clav_gamma_prototype.py",
+      "src_sha256": "975193b965b8b5c88ba515ef32886e7ce73cb61ca94a9746ef647963f2042f03",
+      "dst_sha256": "975193b965b8b5c88ba515ef32886e7ce73cb61ca94a9746ef647963f2042f03"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_research\\xcore.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\xcore.py",
+      "src_sha256": "2b1ced695c22da03eec55c20475e4b26997136b671d98eb3eed16b27c43de1bd",
+      "dst_sha256": "2b1ced695c22da03eec55c20475e4b26997136b671d98eb3eed16b27c43de1bd"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_research\\ivfast.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\ivfast.py",
+      "src_sha256": "3744a5697ac2839a04c24bc1b694608ef7a56b4511790e47a5b5e005e08f95f6",
+      "dst_sha256": "3744a5697ac2839a04c24bc1b694608ef7a56b4511790e47a5b5e005e08f95f6"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\r2_research\\vendor\\exact_math.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/r2_iso\\exact_math.py",
+      "src_sha256": "fd4362d42adfe750e4dcb2aa427cd3ece7b432bb1c149f26c9e6811a7943c10d",
+      "dst_sha256": "fd4362d42adfe750e4dcb2aa427cd3ece7b432bb1c149f26c9e6811a7943c10d"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\t3_full_tree\\TORSO-proof-closure\\scripts\\torso_inner_switch_and_smoothness_verify.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/t3_torso/TORSO-proof-closure\\scripts\\torso_inner_switch_and_smoothness_verify.py",
+      "src_sha256": "a7de11141f701b01fc0d8a11ac57347f1c19e484c92b99eece01fb27052c77c4",
+      "dst_sha256": "a7de11141f701b01fc0d8a11ac57347f1c19e484c92b99eece01fb27052c77c4"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\t3_full_tree\\TORSO-proof-closure\\scripts\\torso_node_probe.mjs",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/t3_torso/TORSO-proof-closure\\scripts\\torso_node_probe.mjs",
+      "src_sha256": "8922f4d4694c49584cbd829fd5379e05f1e253a2caa1ec18bae1b87a71a4de18",
+      "dst_sha256": "8922f4d4694c49584cbd829fd5379e05f1e253a2caa1ec18bae1b87a71a4de18"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\t3_full_tree\\TORSO-proof-closure\\scripts\\vendor_torso\\exact_math.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/t3_torso/TORSO-proof-closure\\scripts\\vendor_torso\\exact_math.py",
+      "src_sha256": "fd4362d42adfe750e4dcb2aa427cd3ece7b432bb1c149f26c9e6811a7943c10d",
+      "dst_sha256": "fd4362d42adfe750e4dcb2aa427cd3ece7b432bb1c149f26c9e6811a7943c10d"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\t3_full_tree\\TORSO-proof-closure\\scripts\\vendor_torso\\torso_exact.py",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work/t3_torso/TORSO-proof-closure\\scripts\\vendor_torso\\torso_exact.py",
+      "src_sha256": "be47a0378910af49cb1675a0d3674bb296883cc062a05c0ded15b3b9441a9974",
+      "dst_sha256": "be47a0378910af49cb1675a0d3674bb296883cc062a05c0ded15b3b9441a9974"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\regions_src\\regions.js",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work\\js_local\\q12\\regions.js",
+      "src_sha256": "655421d7960ae5afc32559d4a121eeb3ed0bd84b2be0ad91a3ad3dca2970b1d2",
+      "dst_sha256": "655421d7960ae5afc32559d4a121eeb3ed0bd84b2be0ad91a3ad3dca2970b1d2"
+    },
+    {
+      "src": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\readonly_snapshot\\regions_src\\ruleVersion.js",
+      "dst": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\hand\\work\\js_local\\q12\\ruleVersion.js",
+      "src_sha256": "8e32cc76d3146259cbb9158588113364f8c01d19439e7ff2528fb879ea6e73e4",
+      "dst_sha256": "8e32cc76d3146259cbb9158588113364f8c01d19439e7ff2528fb879ea6e73e4"
+    }
+  ]
+}

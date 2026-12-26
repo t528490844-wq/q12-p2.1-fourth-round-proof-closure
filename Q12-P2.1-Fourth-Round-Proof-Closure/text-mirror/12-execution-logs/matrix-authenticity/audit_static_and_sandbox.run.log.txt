@@ -1,0 +1,13 @@
+t3_full_tree/automated-consistency-audit/scripts/build_stage2a_head_clav_hand.py:249: SyntaxWarning: invalid escape sequence '\i'
+t3_full_tree/automated-consistency-audit/scripts/build_stage2a_head_clav_hand.py:350: SyntaxWarning: invalid escape sequence '\ '
+WROTE C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/subagents/matrix/out/scripts_and_logs/audit_experiments_results.json
+W1 child exit 7 -> wrapper rc 0 meta exit 7
+W2 timeout -> wrapper rc 0 meta None True
+W3 node missing -> wrapper rc 1 child marker True meta exists False
+chain rc 0 step exit 3 chain index [{'id': 'T4_CHAIN_FAIL', 'script': 't4_fail_step.py', 'exit_code': 3, 'timed_out': False, 'duration_s': 0.1244, 'script_sha256_after': ''}]
+head crash rc 1 stderr tail: ModuleNotFoundError: No module named 'exact_math'
+C1_normal_clean rc= 0 all_ok= True extra_mutant= None err_last= 
+C2_python_O_clean rc= 0 all_ok= True extra_mutant= None err_last= 
+C3_normal_mutated_schema_extraProps rc= 1 all_ok= None extra_mutant= None err_last= AssertionError: mutant extra_proof_kind_field unexpectedly accepted
+C4_python_O_mutated_schema_extraProps rc= 0 all_ok= True extra_mutant= None err_last= 
+AST summary: 105 523 {'except_pass': 2} {'torso_near_ast': {'file': 'r2_prototypes\\q12_exact_prototype.py', 'func': 'torso_near', 'def_lineno': 1129, 'ast_Try_count': 0, 'point_roots_Load_lines': [], 'point_roots_Store_lines': []}, 'torso_lateral_candidates_ast': {'file': 'r2_prototypes\\vendor_p2\\torso_exact.py', 'func': 'torso_lateral_candidates', 'def_lineno': 1162, 'ast_Try_count': 0, 'point_roots_Load_lines': [], 'point_roots_Store_lines': [1200, 1314]}, 'torso_lateral_candidates_func_lineno_expected': 1162}

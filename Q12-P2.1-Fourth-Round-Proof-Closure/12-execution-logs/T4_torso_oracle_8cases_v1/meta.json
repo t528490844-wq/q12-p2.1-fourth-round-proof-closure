@@ -1,0 +1,88 @@
+{
+  "schema": "q12-t4-isolated-execution-meta/v1",
+  "task_id": "T4_torso_oracle_8cases_v1",
+  "run_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_8cases_v1",
+  "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-I",
+    "-B",
+    "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_8cases_v1\\work\\run_t4_oracle_torso_8cases.py",
+    "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/torso_8_defect_cases.json"
+  ],
+  "private_script_sha256": "db654deef549efb9da193de0c1316ca96a3ecf966acc6d8ed9302ad593e992ab",
+  "cwd": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_8cases_v1\\work",
+  "tmp_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_8cases_v1\\tmp",
+  "out_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_8cases_v1\\out",
+  "log_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_8cases_v1\\logs",
+  "python_executable": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+  "python_version": "3.13.14 (main, Jun 11 2026, 04:04:46) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "win32",
+  "start_utc": "2026-12-26T05:48:05.848882+00:00",
+  "end_utc": "2026-12-26T05:48:07.272583+00:00",
+  "wall_duration_s": 1.423703,
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 900.0,
+  "exception_text": null,
+  "seed": "20261226",
+  "env_overrides": {
+    "TMP": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_8cases_v1\\tmp",
+    "TEMP": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_8cases_v1\\tmp",
+    "TMPDIR": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_8cases_v1\\tmp",
+    "HOME": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_8cases_v1\\home",
+    "USERPROFILE": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_8cases_v1\\home",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONHASHSEED": "20261226"
+  },
+  "wrapper_exit_semantics": "nonzero iff child failed/timed_out/input changed/all_ok check failed (NEVER unconditional 0)",
+  "inputs_pre": [
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/torso_8_defect_cases.json",
+      "expected_sha256": "4de0e8a3f8989111d12f8ce7194ab99177e14500524c3ba8e6ce2444b94d7d94",
+      "actual_sha256_pre": "4de0e8a3f8989111d12f8ce7194ab99177e14500524c3ba8e6ce2444b94d7d94",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/run_t4_oracle_torso_8cases.py",
+      "expected_sha256": "db654deef549efb9da193de0c1316ca96a3ecf966acc6d8ed9302ad593e992ab",
+      "actual_sha256_pre": "db654deef549efb9da193de0c1316ca96a3ecf966acc6d8ed9302ad593e992ab",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/torso_oracle_t4.py",
+      "expected_sha256": "2e48964e0178303b7b2e0a74781a120b8973244a37094d44128c605837bc3584",
+      "actual_sha256_pre": "2e48964e0178303b7b2e0a74781a120b8973244a37094d44128c605837bc3584",
+      "ok_pre": true
+    }
+  ],
+  "inputs_post": [
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/torso_8_defect_cases.json",
+      "actual_sha256_post": "4de0e8a3f8989111d12f8ce7194ab99177e14500524c3ba8e6ce2444b94d7d94",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/run_t4_oracle_torso_8cases.py",
+      "actual_sha256_post": "db654deef549efb9da193de0c1316ca96a3ecf966acc6d8ed9302ad593e992ab",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/torso_oracle_t4.py",
+      "actual_sha256_post": "2e48964e0178303b7b2e0a74781a120b8973244a37094d44128c605837bc3584",
+      "unchanged_after_run": true
+    }
+  ],
+  "input_sha_all_verified": true,
+  "out_files_created": [
+    {
+      "rel": "result.json",
+      "bytes": 6407,
+      "sha256": "e78c1cc790dfed2666c467b5744a33ffd1190faa84acda86eb80b5e5781e86b4"
+    }
+  ],
+  "tmp_files_left_count": 0,
+  "result_json_all_ok": true,
+  "runner_all_ok": true
+}

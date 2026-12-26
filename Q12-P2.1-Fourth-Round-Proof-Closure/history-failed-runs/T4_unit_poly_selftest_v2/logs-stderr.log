@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_unit_poly_selftest_v2\work\test_t4_poly.py", line 132, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_unit_poly_selftest_v2\work\test_t4_poly.py", line 25, in main
+    check("poly_product_identity", a == P.mul(P.mul([-F(1), F(1)], P.pow_([F(1), F(1)], 2)), [-F(2), F(1)]))
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_unit_poly_selftest_v2\work\test_t4_poly.py", line 20, in check
+    raise AssertionError(name)
+AssertionError: poly_product_identity

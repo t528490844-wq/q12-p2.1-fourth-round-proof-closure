@@ -1,0 +1,1 @@
+{"idx": 6, "status": null, "cmp": null, "exc": "AssertionError: denominator zero inside candidate interval", "duration_s": 61.642}

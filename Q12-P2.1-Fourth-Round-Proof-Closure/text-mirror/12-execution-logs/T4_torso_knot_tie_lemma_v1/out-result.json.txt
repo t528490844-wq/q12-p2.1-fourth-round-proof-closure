@@ -1,0 +1,49 @@
+{
+  "schema": "t4-torso-knot-tie-exact-lemma/v1",
+  "case": {
+    "part_id": 6,
+    "p": [
+      "71/500",
+      "1/50",
+      "0"
+    ],
+    "delta": "1/500"
+  },
+  "claim": "cmp = 0, near = True (exact tie at q* = (7/50, 1/50, 0))",
+  "certificate": "exact_rational_closed_form_inequality_l1_l7",
+  "checks": {
+    "L1_seg3_symbolic_coeff": "3/50",
+    "L1_seg2_symbolic_coeff": "9/250",
+    "L1_C2": "135/49",
+    "L1_C3": "225/64",
+    "L1_C": "225/64",
+    "L1_rational_grid_points": 42,
+    "L2_C_h0_sq": "9/6400",
+    "L2_lt_delta": true,
+    "L3_one_minus_D2": "1539/2500",
+    "L3_s_star_lower_bound": "454400/278559",
+    "L3_s_star_gt_1": true,
+    "L4_2_delta_C": "9/640",
+    "L4_lt_1": true,
+    "L4_witness_q": [
+      "7/50",
+      "1/50",
+      "0"
+    ],
+    "L4_witness_d2": "1/250000",
+    "L4_equals_delta2": true,
+    "L5_h0_sq": "1/2500",
+    "L5_delta2": "1/250000",
+    "L5_h0_sq_gt_delta2": true,
+    "L6_inner_x_max": "16833/128000",
+    "L6_x_gap": "1343/128000",
+    "L6_x_gap_gt_delta": true,
+    "L7_caps_y": [
+      "-3/10",
+      "1/2"
+    ],
+    "L7_ctop_y_min": "17/40"
+  },
+  "bb_interval_limitation": "Pure parameter-box B&B cannot certify lb == delta^2 in finite splits at this non-smooth R minimum knot; both independent T4 B&B implementations return UNRESOLVED_BUDGET with lb<delta^2 and ub=delta^2. This lemma closes the tie without epsilon.",
+  "all_ok": true
+}

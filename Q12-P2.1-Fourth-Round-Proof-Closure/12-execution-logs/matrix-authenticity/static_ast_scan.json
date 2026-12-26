@@ -1,0 +1,123 @@
+{
+ "summary": {
+  "total_py_files_parsed": 105,
+  "syntax_errors": [],
+  "total_bare_assert_nodes": 523,
+  "explicit_exit_0_occurrences": [],
+  "top_scripts_by_assert_count": [
+   [
+    "t3_full_tree/strict-iff-comparator-unified-spec/scripts/unified_comparator_spec_verify.py",
+    47
+   ],
+   [
+    "r2_prototypes/vendor_p2/exact_math.py",
+    19
+   ],
+   [
+    "r2_research/vendor/exact_math.py",
+    19
+   ],
+   [
+    "t3_full_tree/HEAD-resultant-degree-proof/history_superseded/fix15_factor2_bug__head_symmetry_axis_drift_verify.py",
+    19
+   ],
+   [
+    "t3_full_tree/HEAD-resultant-degree-proof/history_superseded/fix16_sin_num_factor_bug__head_symmetry_axis_drift_verify.py",
+    19
+   ],
+   [
+    "t3_full_tree/HEAD-resultant-degree-proof/scripts/exact_math.py",
+    19
+   ],
+   [
+    "t3_full_tree/HEAD-resultant-degree-proof/scripts/head_symmetry_axis_drift_verify.py",
+    19
+   ],
+   [
+    "t3_full_tree/TORSO-proof-closure/scripts/vendor_torso/exact_math.py",
+    19
+   ],
+   [
+    "t3_full_tree/formal-test-execution-logs/sandbox/fakeJ/deliver/v035/s151/q12-p1-adjudication-integration-p2-1-research/scripts/exact_math.py",
+    19
+   ],
+   [
+    "t3_full_tree/HEAD-resultant-degree-proof/history_superseded/fix14_closure_bug__head_symmetry_axis_drift_verify.py",
+    18
+   ],
+   [
+    "t3_full_tree/TORSO-proof-closure/scripts/torso_erratum_and_static_verify.py",
+    18
+   ],
+   [
+    "t3_full_tree/HEAD-resultant-degree-proof/scripts/head_full_boundary_exact_verify.py",
+    16
+   ],
+   [
+    "t3_full_tree/CLAV-boundary-set-proof/scripts/clav_set_verification.py",
+    12
+   ],
+   [
+    "t3_full_tree/HEAD-resultant-degree-proof/history_superseded/superseded_seam_no_G_factor__head_full_boundary_exact_verify.py",
+    11
+   ],
+   [
+    "t3_full_tree/HEAD-resultant-degree-proof/scripts/head_lagrange36_corrected.py",
+    11
+   ]
+  ],
+  "findings_by_kind": {
+   "except_pass": 2
+  },
+  "specific_prototype_ast": {
+   "torso_near_ast": {
+    "file": "r2_prototypes\\q12_exact_prototype.py",
+    "func": "torso_near",
+    "def_lineno": 1129,
+    "ast_Try_count": 0,
+    "point_roots_Load_lines": [],
+    "point_roots_Store_lines": []
+   },
+   "torso_lateral_candidates_ast": {
+    "file": "r2_prototypes\\vendor_p2\\torso_exact.py",
+    "func": "torso_lateral_candidates",
+    "def_lineno": 1162,
+    "ast_Try_count": 0,
+    "point_roots_Load_lines": [],
+    "point_roots_Store_lines": [
+     1200,
+     1314
+    ]
+   },
+   "torso_lateral_candidates_func_lineno_expected": 1162
+  }
+ },
+ "findings": [
+  {
+   "kind": "except_pass",
+   "file": "t3_full_tree/formal-test-execution-logs/run_single_logged.py",
+   "line": 25,
+   "exc_type": "OSError",
+   "snippet": "except OSError:",
+   "context": [
+    "out[os.path.relpath(p, d).replace(\"\\\\\", \"/\")] = sha256_file(p)",
+    "except OSError:",
+    "pass",
+    "return out"
+   ]
+  },
+  {
+   "kind": "except_pass",
+   "file": "t3_full_tree/formal-test-execution-logs/run_suite.py",
+   "line": 40,
+   "exc_type": "OSError",
+   "snippet": "except OSError:",
+   "context": [
+    "out[rel] = sha256_file(p)",
+    "except OSError:",
+    "pass",
+    "return out"
+   ]
+  }
+ ]
+}

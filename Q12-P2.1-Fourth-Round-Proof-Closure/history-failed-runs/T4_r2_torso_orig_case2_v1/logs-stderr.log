@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_r2_torso_orig_case2_v1\work\run_r2_torso_orig_case.py", line 6, in <module>
+    import q12_exact_prototype as qp
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_r2_torso_orig_case2_v1\work\q12_exact_prototype.py", line 23, in <module>
+    import exact_frustum as ef
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_r2_torso_orig_case2_v1\work\exact_frustum.py", line 18, in <module>
+    from quadratic_field import (
+    ...<2 lines>...
+    )
+ModuleNotFoundError: No module named 'quadratic_field'

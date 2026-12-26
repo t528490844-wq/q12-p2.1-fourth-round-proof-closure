@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_head_deepen_v1\work\head_deepen_t4.py", line 327, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_head_deepen_v1\work\head_deepen_t4.py", line 265, in main
+    C_iv = eval_C_iv(Cspec, lam_iv, v_iv)
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_head_deepen_v1\work\head_deepen_t4.py", line 126, in eval_C_iv
+    acc = acc * lam_iv + Iv(cf)
+                         ~~^^^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_head_deepen_v1\work\head_deepen_t4.py", line 26, in __init__
+    self.lo = F(lo)
+              ~^^^^
+  File "C:\Users\SHAONVDEMENG\.workbuddy-ai\binaries\python\versions\3.13.12\Lib\fractions.py", line 281, in __new__
+    raise TypeError("argument should be a string "
+                    "or a Rational instance")
+TypeError: argument should be a string or a Rational instance

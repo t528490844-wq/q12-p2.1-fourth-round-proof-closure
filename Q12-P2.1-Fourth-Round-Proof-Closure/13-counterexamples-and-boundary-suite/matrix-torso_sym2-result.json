@@ -1,0 +1,31 @@
+{
+  "runner_mode": "symmetry_unresolved",
+  "pid": 1840,
+  "python_version": "3.13.14 (main, Jun 11 2026, 04:04:46) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+  "input_sha256": {
+    "q12_exact_prototype.py": "a293935b6b914068b46531445f04203809a1d26e7e63573d58bee47111e308ba",
+    "vendor/torso_exact.py": "be47a0378910af49cb1675a0d3674bb296883cc062a05c0ded15b3b9441a9974",
+    "independent_torso_ref.py": "51afa8ea34201ea9e4741182b12d6b19e5c94815300235ec9b02d01252fb0f19"
+  },
+  "p_exact_dyadic": [
+    "8070450532247929/36028797018963968",
+    "3242591731706757/18014398509481984",
+    "0"
+  ],
+  "p_float": [
+    0.224,
+    0.18,
+    0.0
+  ],
+  "delta_exact_dyadic": "3458764513820541/288230376151711744",
+  "torso_near_duration_s": 0.0649,
+  "torso_near_out": {
+    "status": "UNRESOLVED:side_c1_seg1_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg2_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg3_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg4_UNRESOLVED_SYMMETRY_BRANCH;side_c1_seg5_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg1_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg2_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg3_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg4_UNRESOLVED_SYMMETRY_BRANCH;side_c93/100_seg5_UNRESOLVED_SYMMETRY_BRANCH",
+    "near": null,
+    "cmp": null
+  },
+  "fail_closed_symmetry_observed": true,
+  "total_duration_s": 0.0653,
+  "exit_code": 0
+}

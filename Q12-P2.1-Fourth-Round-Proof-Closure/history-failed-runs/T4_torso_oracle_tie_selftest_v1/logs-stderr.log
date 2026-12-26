@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_torso_oracle_tie_selftest_v1\work\test_torso_oracle_tie.py", line 24, in <module>
+    r = O.oracle_compare(6, (x0, py, F(0)), d, max_splits=25000)
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_torso_oracle_tie_selftest_v1\work\torso_oracle_t4.py", line 559, in oracle_compare
+    try_witness(q)
+    ~~~~~~~~~~~^^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_torso_oracle_tie_selftest_v1\work\torso_oracle_t4.py", line 483, in try_witness
+    in_O, on_b = member_predicates(part_id, q)
+                 ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_torso_oracle_tie_selftest_v1\work\torso_oracle_t4.py", line 229, in member_predicates
+    Rv = R_interval(IV(y))
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_torso_oracle_tie_selftest_v1\work\torso_oracle_t4.py", line 172, in R_interval
+    assert yiv.lo == yiv.hi and yiv.lo in R_KNOT_VALS
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

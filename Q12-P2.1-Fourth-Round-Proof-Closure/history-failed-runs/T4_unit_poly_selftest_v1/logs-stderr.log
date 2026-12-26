@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_unit_poly_selftest_v1\work\test_t4_poly.py", line 131, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_unit_poly_selftest_v1\work\test_t4_poly.py", line 25, in main
+    check("gcd", P.deg(P.pgcd(a, P.deriv(a))) == 2)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SHAONVDEMENG\WorkBuddy AI\2026-12-04-17-51-03\.t4_isolated_work\runs\T4_unit_poly_selftest_v1\work\test_t4_poly.py", line 20, in check
+    raise AssertionError(name)
+AssertionError: gcd

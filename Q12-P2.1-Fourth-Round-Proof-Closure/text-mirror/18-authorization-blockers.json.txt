@@ -1,0 +1,31 @@
+{
+  "schema": "q12-t4-authorization-blockers/v1",
+  "count": 5,
+  "blockers": [
+    {
+      "id": "T4-AUTH-01",
+      "blocker": "G-P2F-PROOF 14 项未 PASS（仅基线完整性 PASS）",
+      "requires": "Owner 签署门禁 PASS 或明确书面豁免"
+    },
+    {
+      "id": "T4-AUTH-02",
+      "blocker": "G1 规格锁未正式签批、D-20 书面实施授权未下达",
+      "requires": "Owner 签署 G1 与 D-20"
+    },
+    {
+      "id": "T4-AUTH-03",
+      "blocker": "r1.2 冻结包与原始向量禁止重制/覆盖；生产文件白名单与 3 个精确接口未授权",
+      "requires": "Owner 单独授权新基线重制与生产接口实施"
+    },
+    {
+      "id": "T4-AUTH-04",
+      "blocker": "OD-01～12 裁定与 PENDING 阈值未决",
+      "requires": "Owner 裁定"
+    },
+    {
+      "id": "T4-AUTH-05",
+      "blocker": "GPT 独立技术审查与 Owner 最终决定未完成",
+      "requires": "提交本包至 GPT 独立审查 → Owner 决定"
+    }
+  ]
+}

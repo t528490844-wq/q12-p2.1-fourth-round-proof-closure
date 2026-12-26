@@ -1,0 +1,127 @@
+{
+  "schema": "q12-t4-isolated-execution-meta/v1",
+  "task_id": "T4_r2_torso_orig_case4_v1",
+  "run_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case4_v1",
+  "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-I",
+    "-B",
+    "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case4_v1\\work\\run_r2_torso_orig_case.py",
+    "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/torso_8_defect_cases.json",
+    "4"
+  ],
+  "private_script_sha256": "8a974652d835e22ef54d2d92537da37f309a90aa9d6e56af66eaf8a2c8ac733f",
+  "cwd": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case4_v1\\work",
+  "tmp_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case4_v1\\tmp",
+  "out_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case4_v1\\out",
+  "log_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case4_v1\\logs",
+  "python_executable": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+  "python_version": "3.13.14 (main, Jun 11 2026, 04:04:46) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "win32",
+  "start_utc": "2026-12-26T05:48:05.215902+00:00",
+  "end_utc": "2026-12-26T05:48:05.348450+00:00",
+  "wall_duration_s": 0.132548,
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 480.0,
+  "exception_text": null,
+  "seed": "20261226",
+  "env_overrides": {
+    "TMP": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case4_v1\\tmp",
+    "TEMP": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case4_v1\\tmp",
+    "TMPDIR": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case4_v1\\tmp",
+    "HOME": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case4_v1\\home",
+    "USERPROFILE": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_r2_torso_orig_case4_v1\\home",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONHASHSEED": "20261226"
+  },
+  "wrapper_exit_semantics": "nonzero iff child failed/timed_out/input changed/all_ok check failed (NEVER unconditional 0)",
+  "inputs_pre": [
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/torso_8_defect_cases.json",
+      "expected_sha256": "4de0e8a3f8989111d12f8ce7194ab99177e14500524c3ba8e6ce2444b94d7d94",
+      "actual_sha256_pre": "4de0e8a3f8989111d12f8ce7194ab99177e14500524c3ba8e6ce2444b94d7d94",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/run_r2_torso_orig_case.py",
+      "expected_sha256": "8a974652d835e22ef54d2d92537da37f309a90aa9d6e56af66eaf8a2c8ac733f",
+      "actual_sha256_pre": "8a974652d835e22ef54d2d92537da37f309a90aa9d6e56af66eaf8a2c8ac733f",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/readonly_snapshot/r2_prototypes/q12_exact_prototype.py",
+      "expected_sha256": "a293935b6b914068b46531445f04203809a1d26e7e63573d58bee47111e308ba",
+      "actual_sha256_pre": "a293935b6b914068b46531445f04203809a1d26e7e63573d58bee47111e308ba",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/readonly_snapshot/r2_prototypes/vendor_p2/exact_math.py",
+      "expected_sha256": "fd4362d42adfe750e4dcb2aa427cd3ece7b432bb1c149f26c9e6811a7943c10d",
+      "actual_sha256_pre": "fd4362d42adfe750e4dcb2aa427cd3ece7b432bb1c149f26c9e6811a7943c10d",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/readonly_snapshot/r2_prototypes/vendor_p2/p2_exact_algorithms.py",
+      "expected_sha256": "a064df69fbab34547479749f59892c63e54e2722738eaa5ce0fe93869604ebc3",
+      "actual_sha256_pre": "a064df69fbab34547479749f59892c63e54e2722738eaa5ce0fe93869604ebc3",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/readonly_snapshot/r2_prototypes/vendor_p2/exact_frustum.py",
+      "expected_sha256": "12d7d1d53441f077f24c8414fa006478bdf77994dac300bd19dcd7763eeaa5ee",
+      "actual_sha256_pre": "12d7d1d53441f077f24c8414fa006478bdf77994dac300bd19dcd7763eeaa5ee",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/readonly_snapshot/r2_prototypes/vendor_p2/torso_exact.py",
+      "expected_sha256": "be47a0378910af49cb1675a0d3674bb296883cc062a05c0ded15b3b9441a9974",
+      "actual_sha256_pre": "be47a0378910af49cb1675a0d3674bb296883cc062a05c0ded15b3b9441a9974",
+      "ok_pre": true
+    }
+  ],
+  "inputs_post": [
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/torso_8_defect_cases.json",
+      "actual_sha256_post": "4de0e8a3f8989111d12f8ce7194ab99177e14500524c3ba8e6ce2444b94d7d94",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/run_r2_torso_orig_case.py",
+      "actual_sha256_post": "8a974652d835e22ef54d2d92537da37f309a90aa9d6e56af66eaf8a2c8ac733f",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/readonly_snapshot/r2_prototypes/q12_exact_prototype.py",
+      "actual_sha256_post": "a293935b6b914068b46531445f04203809a1d26e7e63573d58bee47111e308ba",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/readonly_snapshot/r2_prototypes/vendor_p2/exact_math.py",
+      "actual_sha256_post": "fd4362d42adfe750e4dcb2aa427cd3ece7b432bb1c149f26c9e6811a7943c10d",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/readonly_snapshot/r2_prototypes/vendor_p2/p2_exact_algorithms.py",
+      "actual_sha256_post": "a064df69fbab34547479749f59892c63e54e2722738eaa5ce0fe93869604ebc3",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/readonly_snapshot/r2_prototypes/vendor_p2/exact_frustum.py",
+      "actual_sha256_post": "12d7d1d53441f077f24c8414fa006478bdf77994dac300bd19dcd7763eeaa5ee",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/readonly_snapshot/r2_prototypes/vendor_p2/torso_exact.py",
+      "actual_sha256_post": "be47a0378910af49cb1675a0d3674bb296883cc062a05c0ded15b3b9441a9974",
+      "unchanged_after_run": true
+    }
+  ],
+  "input_sha_all_verified": true,
+  "out_files_created": [],
+  "tmp_files_left_count": 0,
+  "result_json_all_ok": null,
+  "runner_all_ok": false
+}

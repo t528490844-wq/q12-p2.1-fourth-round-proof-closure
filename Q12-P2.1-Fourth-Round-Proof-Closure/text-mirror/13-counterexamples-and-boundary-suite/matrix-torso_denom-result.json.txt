@@ -1,0 +1,29 @@
+{
+  "runner_mode": "denom_crash",
+  "pid": 3852,
+  "python_version": "3.13.14 (main, Jun 11 2026, 04:04:46) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+  "input_sha256": {
+    "q12_exact_prototype.py": "a293935b6b914068b46531445f04203809a1d26e7e63573d58bee47111e308ba",
+    "vendor/torso_exact.py": "be47a0378910af49cb1675a0d3674bb296883cc062a05c0ded15b3b9441a9974",
+    "independent_torso_ref.py": "51afa8ea34201ea9e4741182b12d6b19e5c94815300235ec9b02d01252fb0f19"
+  },
+  "p_exact_dyadic": [
+    "1780246440937043/9007199254740992",
+    "3242591731706757/18014398509481984",
+    "4709345251758791/72057594037927936"
+  ],
+  "p_float": [
+    0.1976470588235294,
+    0.18,
+    0.06535529411764705
+  ],
+  "delta_exact_dyadic": "3458764513820541/288230376151711744",
+  "uncaught_exception_type": "AssertionError",
+  "uncaught_exception_str": "denominator zero inside candidate interval",
+  "uncaught_exception_repr": "AssertionError('denominator zero inside candidate interval')",
+  "traceback_tail": "Traceback (most recent call last):\n  File \"C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\matrix\\work\\torso_runner.py\", line 105, in <module>\n    out = qp.torso_near(6, pF, dF)\n  File \"C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\matrix\\work\\torso_denom\\proto\\q12_exact_prototype.py\", line 1147, in torso_near\n    r = te.torso_lateral_candidates(seg, p, delta, ymin=ymin, ymax=ymax, top_cut=True)\n  File \"C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\subagents\\matrix\\work\\torso_denom\\proto\\vendor\\torso_exact.py\", line 1238, in torso_lateral_candidates\n    raise AssertionError(\"denominator zero inside candidate interval\")\nAssertionError: denominator zero inside candidate interval\n",
+  "torso_near_duration_s": 60.7146,
+  "total_duration_s": 60.7147,
+  "exit_code": 0
+}

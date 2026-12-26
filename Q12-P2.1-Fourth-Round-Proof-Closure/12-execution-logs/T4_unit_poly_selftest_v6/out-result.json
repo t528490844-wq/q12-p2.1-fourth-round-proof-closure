@@ -1,0 +1,209 @@
+{
+  "schema": "q12-t4-t4-poly-selftest/v1",
+  "seed": 20261226,
+  "total_checks": 50,
+  "passed": 50,
+  "all_ok": true,
+  "checks": [
+    {
+      "name": "deg",
+      "pass": true
+    },
+    {
+      "name": "poly_product_identity",
+      "pass": true
+    },
+    {
+      "name": "gcd",
+      "pass": true
+    },
+    {
+      "name": "sf_deg",
+      "pass": true
+    },
+    {
+      "name": "divmod_identity",
+      "pass": true
+    },
+    {
+      "name": "sturm_total_distinct",
+      "pass": true
+    },
+    {
+      "name": "sturm_subinterval",
+      "pass": true
+    },
+    {
+      "name": "sturm_open_excludes_endpoints_-1_0",
+      "pass": true
+    },
+    {
+      "name": "sturm_open_excludes_0_includes_half",
+      "pass": true
+    },
+    {
+      "name": "sturm_sqrt2",
+      "pass": true
+    },
+    {
+      "name": "isolation_count_matches_sturm",
+      "pass": true
+    },
+    {
+      "name": "isolation_point_37_101_present",
+      "pass": true
+    },
+    {
+      "name": "isolation_all_point_roots_present_or_isolated",
+      "pass": true
+    },
+    {
+      "name": "midpoint_rational_root_isolated_as_point",
+      "pass": true
+    },
+    {
+      "name": "sign_at_multiple_root_q_zero",
+      "pass": true
+    },
+    {
+      "name": "sign_at_multiple_root_pos",
+      "pass": true
+    },
+    {
+      "name": "sign_at_root_neg_refine",
+      "pass": true
+    },
+    {
+      "name": "resultant_quadratic_linear_formula",
+      "pass": true
+    },
+    {
+      "name": "bivar_resultant_substitution_identity",
+      "pass": true
+    },
+    {
+      "name": "bareiss_with_zero_pivot_matches_leibniz",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_0",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_1",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_2",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_3",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_4",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_5",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_6",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_7",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_8",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_9",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_10",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_11",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_12",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_13",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_14",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_15",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_16",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_17",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_18",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_19",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_20",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_21",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_22",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_23",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_24",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_25",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_26",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_27",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_28",
+      "pass": true
+    },
+    {
+      "name": "rand_sturm_trial_29",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "schema": "q12-t4-automated-consistency-audit/v1",
+  "task": "Q12-P2.1-FOURTH-ROUND-PROOF-CLOSURE-AND-G2-READINESS-05",
+  "check_count": 22,
+  "pass_count": 20,
+  "fail_count": 2,
+  "errors": [
+    {
+      "check": "manifest_all_sha256_ok",
+      "detail": "mismatches=['14-automated-consistency-audit.json']"
+    },
+    {
+      "check": "text_mirror_byte_exact",
+      "detail": "mismatches=['14-automated-consistency-audit.json']"
+    }
+  ],
+  "checks": [
+    {
+      "check": "manifest_file_count_matches",
+      "ok": true,
+      "detail": "362 vs 362"
+    },
+    {
+      "check": "manifest_all_sha256_ok",
+      "ok": false,
+      "detail": "mismatches=['14-automated-consistency-audit.json']"
+    },
+    {
+      "check": "manifest_covers_all_delivery_files",
+      "ok": true,
+      "detail": "extra=[] missing=[]"
+    },
+    {
+      "check": "sha256sums_count",
+      "ok": true,
+      "detail": "363 vs 363"
+    },
+    {
+      "check": "sha256sums_all_match_manifest",
+      "ok": true,
+      "detail": "mismatches=[]"
+    },
+    {
+      "check": "text_mirror_coverage",
+      "ok": true,
+      "detail": "mapped=180 expected=180"
+    },
+    {
+      "check": "text_mirror_byte_exact",
+      "ok": false,
+      "detail": "mismatches=['14-automated-consistency-audit.json']"
+    },
+    {
+      "check": "matrix_144_72_216",
+      "ok": true,
+      "detail": "(144, 72, 216)"
+    },
+    {
+      "check": "matrix_counted_in_144_flags",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "matrix_15_required_fields_all_cells",
+      "ok": true,
+      "detail": "missing=[]"
+    },
+    {
+      "check": "matrix_no_level_promotion",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "matrix_recomputed_subset_144",
+      "ok": true,
+      "detail": "recomputed={'L1_research_evidence_exists': 144, 'L2_research_validation_passed_research_scope': 60, 'L3_software_certificate_preparation_complete': 144, 'L4_production_software_certificate_complete': 0, 'L5_formal_test_passed': 0} stored={'L1_research_evidence_exists': 144, 'L2_research_validation_passed_research_scope': 60, 'L3_software_certificate_preparation_complete': 144, 'L4_production_software_certificate_complete': 0, 'L5_formal_test_passed': 0}"
+    },
+    {
+      "check": "matrix_recomputed_extra_72",
+      "ok": true,
+      "detail": "recomputed={'L1_research_evidence_exists': 72, 'L2_research_validation_passed_research_scope': 0, 'L3_software_certificate_preparation_complete': 72, 'L4_production_software_certificate_complete': 0, 'L5_formal_test_passed': 0} stored={'L1_research_evidence_exists': 72, 'L2_research_validation_passed_research_scope': 0, 'L3_software_certificate_preparation_complete': 72, 'L4_production_software_certificate_complete': 0, 'L5_formal_test_passed': 0}"
+    },
+    {
+      "check": "matrix_recomputed_full_216",
+      "ok": true,
+      "detail": "recomputed={'L1_research_evidence_exists': 216, 'L2_research_validation_passed_research_scope': 60, 'L3_software_certificate_preparation_complete': 216, 'L4_production_software_certificate_complete': 0, 'L5_formal_test_passed': 0} stored={'L1_research_evidence_exists': 216, 'L2_research_validation_passed_research_scope': 60, 'L3_software_certificate_preparation_complete': 216, 'L4_production_software_certificate_complete': 0, 'L5_formal_test_passed': 0}"
+    },
+    {
+      "check": "gate_item_count_14",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "gate_status_vocabulary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "gate_counts_recomputed",
+      "ok": true,
+      "detail": "{'NOT RUN': 1, 'NOT PASS': 6, 'NOT PROVEN': 3, 'PASS': 1, 'BLOCKED': 3} vs {'BLOCKED': 3, 'NOT PASS': 6, 'NOT PROVEN': 3, 'NOT RUN': 1, 'PASS': 1}"
+    },
+    {
+      "check": "gate_not_pass_no_auth",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "dag_18_unique_parts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "dag_chain_fields",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "t4_result_sha_index_matches_delivered",
+      "ok": true,
+      "detail": "mismatches=[]"
+    },
+    {
+      "check": "frozen_baseline_and_head_constants",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "recomputed_statistics": {
+    "delivery_file_count": 362,
+    "text_mirror_count": 180,
+    "matrix_144_72_216": [
+      144,
+      72,
+      216
+    ],
+    "matrix_full_five_level": {
+      "L1_research_evidence_exists": 216,
+      "L2_research_validation_passed_research_scope": 60,
+      "L3_software_certificate_preparation_complete": 216,
+      "L4_production_software_certificate_complete": 0,
+      "L5_formal_test_passed": 0
+    },
+    "gate_status_counts": {
+      "NOT RUN": 1,
+      "NOT PASS": 6,
+      "NOT PROVEN": 3,
+      "PASS": 1,
+      "BLOCKED": 3
+    },
+    "gate_status": "NOT PASS",
+    "dag_part_count": 18
+  },
+  "all_ok": false
+}

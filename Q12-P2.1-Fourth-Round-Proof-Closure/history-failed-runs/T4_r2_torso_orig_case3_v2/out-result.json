@@ -1,0 +1,29 @@
+{
+  "case_index": 3,
+  "case_meta": {
+    "part_id": 6,
+    "c_scale": "1",
+    "tau": "1/4",
+    "yoff": "0",
+    "p_exact": [
+      "1780246440937043/9007199254740992",
+      "3242591731706757/18014398509481984",
+      "4709345251758791/72057594037927936"
+    ],
+    "delta_exact": "3458764513820541/288230376151711744"
+  },
+  "p": [
+    "1780246440937043/9007199254740992",
+    "3242591731706757/18014398509481984",
+    "4709345251758791/72057594037927936"
+  ],
+  "delta": "3458764513820541/288230376151711744",
+  "prototype_sha_expected": "a293935b6b914068b46531445f04203809a1d26e7e63573d58bee47111e308ba",
+  "torso_near_exception": "AssertionError: denominator zero inside candidate interval",
+  "torso_near_result": null,
+  "duration_s": 61.68359,
+  "t3_recorded_status": null,
+  "t3_recorded_exception": "AssertionError: denominator zero inside candidate interval",
+  "t3_certified_ref_cmp": 1,
+  "all_ok": true
+}

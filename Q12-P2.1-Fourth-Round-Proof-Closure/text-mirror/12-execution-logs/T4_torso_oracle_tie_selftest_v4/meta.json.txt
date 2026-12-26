@@ -1,0 +1,76 @@
+{
+  "schema": "q12-t4-isolated-execution-meta/v1",
+  "task_id": "T4_torso_oracle_tie_selftest_v4",
+  "run_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v4",
+  "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-I",
+    "-B",
+    "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v4\\work\\test_torso_oracle_tie.py"
+  ],
+  "private_script_sha256": "322571200466b761f7e6d09a9f739d11f16ba07fcc0e85477b7f557d85339296",
+  "cwd": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v4\\work",
+  "tmp_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v4\\tmp",
+  "out_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v4\\out",
+  "log_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v4\\logs",
+  "python_executable": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+  "python_version": "3.13.14 (main, Jun 11 2026, 04:04:46) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "win32",
+  "start_utc": "2026-12-26T05:51:44.496417+00:00",
+  "end_utc": "2026-12-26T05:51:46.530969+00:00",
+  "wall_duration_s": 2.034551,
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_s": 900.0,
+  "exception_text": null,
+  "seed": "20261226",
+  "env_overrides": {
+    "TMP": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v4\\tmp",
+    "TEMP": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v4\\tmp",
+    "TMPDIR": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v4\\tmp",
+    "HOME": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v4\\home",
+    "USERPROFILE": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_torso_oracle_tie_selftest_v4\\home",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONHASHSEED": "20261226"
+  },
+  "wrapper_exit_semantics": "nonzero iff child failed/timed_out/input changed/all_ok check failed (NEVER unconditional 0)",
+  "inputs_pre": [
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/test_torso_oracle_tie.py",
+      "expected_sha256": "322571200466b761f7e6d09a9f739d11f16ba07fcc0e85477b7f557d85339296",
+      "actual_sha256_pre": "322571200466b761f7e6d09a9f739d11f16ba07fcc0e85477b7f557d85339296",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/torso_oracle_t4.py",
+      "expected_sha256": "2e48964e0178303b7b2e0a74781a120b8973244a37094d44128c605837bc3584",
+      "actual_sha256_pre": "2e48964e0178303b7b2e0a74781a120b8973244a37094d44128c605837bc3584",
+      "ok_pre": true
+    }
+  ],
+  "inputs_post": [
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/test_torso_oracle_tie.py",
+      "actual_sha256_post": "322571200466b761f7e6d09a9f739d11f16ba07fcc0e85477b7f557d85339296",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/torso_oracle_t4.py",
+      "actual_sha256_post": "2e48964e0178303b7b2e0a74781a120b8973244a37094d44128c605837bc3584",
+      "unchanged_after_run": true
+    }
+  ],
+  "input_sha_all_verified": true,
+  "out_files_created": [
+    {
+      "rel": "result.json",
+      "bytes": 6460,
+      "sha256": "68bbececd6aed9d79ca1e2b4a1d12374370dc4d0a3fe51b16d64c90591659364"
+    }
+  ],
+  "tmp_files_left_count": 0,
+  "result_json_all_ok": true,
+  "runner_all_ok": true
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "q12-t4-isolated-execution-meta/v1",
+  "task_id": "T4_unit_poly_selftest_v2",
+  "run_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v2",
+  "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-I",
+    "-B",
+    "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v2\\work\\test_t4_poly.py"
+  ],
+  "private_script_sha256": "2c63ea391a23a925db4ad35cca4cc906b9093f324400fa5642d4a8480a5c5525",
+  "cwd": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v2\\work",
+  "tmp_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v2\\tmp",
+  "out_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v2\\out",
+  "log_dir": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v2\\logs",
+  "python_executable": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+  "python_version": "3.13.14 (main, Jun 11 2026, 04:04:46) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "win32",
+  "start_utc": "2026-12-26T05:36:30.856142+00:00",
+  "end_utc": "2026-12-26T05:36:30.957826+00:00",
+  "wall_duration_s": 0.101684,
+  "exit_code": 1,
+  "timed_out": false,
+  "timeout_s": 120.0,
+  "exception_text": null,
+  "seed": "20261226",
+  "env_overrides": {
+    "TMP": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v2\\tmp",
+    "TEMP": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v2\\tmp",
+    "TMPDIR": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v2\\tmp",
+    "HOME": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v2\\home",
+    "USERPROFILE": "C:\\Users\\SHAONVDEMENG\\WorkBuddy AI\\2026-12-04-17-51-03\\.t4_isolated_work\\runs\\T4_unit_poly_selftest_v2\\home",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONHASHSEED": "20261226"
+  },
+  "wrapper_exit_semantics": "nonzero iff child failed/timed_out/input changed/all_ok check failed (NEVER unconditional 0)",
+  "inputs_pre": [
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/test_t4_poly.py",
+      "expected_sha256": "2c63ea391a23a925db4ad35cca4cc906b9093f324400fa5642d4a8480a5c5525",
+      "actual_sha256_pre": "2c63ea391a23a925db4ad35cca4cc906b9093f324400fa5642d4a8480a5c5525",
+      "ok_pre": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/t4_poly.py",
+      "expected_sha256": "5fd6689c6eca323ef4f2985d9d9288c28c2a60eba9c60ddf33990cd3197ffdb3",
+      "actual_sha256_pre": "5fd6689c6eca323ef4f2985d9d9288c28c2a60eba9c60ddf33990cd3197ffdb3",
+      "ok_pre": true
+    }
+  ],
+  "inputs_post": [
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/test_t4_poly.py",
+      "actual_sha256_post": "2c63ea391a23a925db4ad35cca4cc906b9093f324400fa5642d4a8480a5c5525",
+      "unchanged_after_run": true
+    },
+    {
+      "path": "C:/Users/SHAONVDEMENG/WorkBuddy AI/2026-12-04-17-51-03/.t4_isolated_work/scripts/t4_poly.py",
+      "actual_sha256_post": "5fd6689c6eca323ef4f2985d9d9288c28c2a60eba9c60ddf33990cd3197ffdb3",
+      "unchanged_after_run": true
+    }
+  ],
+  "input_sha_all_verified": true,
+  "out_files_created": [],
+  "tmp_files_left_count": 0,
+  "result_json_all_ok": null,
+  "runner_all_ok": false
+}
